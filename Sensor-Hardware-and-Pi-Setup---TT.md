@@ -4,7 +4,7 @@ Before updating the OLA settings, make sure you have the latest OLA firmware usi
 * Use a terminal program like Putty to access the OLA setup menu (baud rate to connect initially: 115200)
 * You will land on a main menu screen that looks like this. Type the number of the menu you want then hit enter to access different configuration menus
 
-[[/SunnyD_TutorialWikis/Screen1.png]]
+[[/images/Screen1.png]]
 
 
 
