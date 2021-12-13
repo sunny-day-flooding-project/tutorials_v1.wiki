@@ -4,7 +4,7 @@ Before updating the OLA settings, make sure you have the latest OLA firmware usi
 * Use a terminal program like Putty to access the OLA setup menu (baud rate to connect initially: 115200)
 * You will land on a main menu screen that looks like this. Type the number of the menu you want then hit enter to access different configuration menus
 
-[[/images/Screen1.png]]
+![MainMenu](https://user-images.githubusercontent.com/89156971/145881014-91dc98bc-6656-4345-a347-80543451495f.JPG)
 
 
 
