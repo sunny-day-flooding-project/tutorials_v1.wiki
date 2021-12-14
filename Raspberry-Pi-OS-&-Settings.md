@@ -1,0 +1,30 @@
+## Materials Required
+* USB-A to USB-C cable
+* Micro HDMI to HDMI cable
+* Keyboard and mouse (preferably wireless)
+* Screen compatible with HDMI inputs
+
+## Raspberry Pi Disk Image
+An image file of our group's most recent Raspberry Pi custom operating system is available at XX.
+
+By downloading and running the image file, you can bypass the setup for OS, Custom Software, and WiFi Connectivity. We recommend following the tutorial at the following link to burn the image with the OS and settings you will need to run your Raspberry Pi: https://www.tomshardware.com/how-to/back-up-raspberry-pi-as-disk-image 
+
+* Download the most recent .img image file from GitHub.
+* Plug microSD 64 GB card into your computer.
+* Follow the instructions from Tom’s hardware (halfway down on the webpage) _Writing Your Raspberry Pi Disk Image to a Card_ to burn the custom OS image file to the SD card.
+* After writing .img file to SD card, insert it into the PI. The metal should face the board, and the piece should click into place.
+* Connect your monitor and keyboard using the Pi USB inputs. Connect the Pi to a monitor using the microHDMI port on the Pi.
+* Find little black power button on the Pi next to the USB-C connection to battery. Hold for 3 seconds to turn on. You should see lights change and a desktop pop up on your monitor.
+
+## Internet and Bluetooth Connections
+After you write the image to the Raspberry Pi disk, you can set up the Bluetooth connection between the Raspberry Pi and the OLA datalogger/Bluetooth module.
+* Connect to an internet connection via the Pi WiFi settings.
+* Open the Bluetooth menu on the Pi and search for devices. If your OLA datalogger & Bluetooth module are powered on, configured, and nearby, you should find it in the device list.
+* Right click the name of your OLA/Bluetooth module in the list and select _pair and trust_.
+* Connect the Bluetooth module via the serial port /dev/rfcomm0. The connection is now saved such that the Pi will not forget it.
+
+## Updates not Reflected in the Image
+If updates are made to the Raspberry Pi OS and settings that are not reflected in the latest disk image, we will note them here.
+
+
+
