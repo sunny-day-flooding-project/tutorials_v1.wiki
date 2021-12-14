@@ -1,3 +1,8 @@
+## Materials Required
+* USB-A to USB-C cable
+* Sparkfun OpenLog Artemis datalogger
+* Bluetooth module
+
 ## Open Log Artemis (OLA) Setup
 The OLA is an Sparkfun open-source data logger that is can interface with our Bar02 pressure transducer. Before updating the OLA settings, make sure you have the latest OLA firmware using the Artemis Firmware Uploader available at this link. https://learn.sparkfun.com/tutorials/openlog-artemis-hookup-guide/updating-firmware. 
 
