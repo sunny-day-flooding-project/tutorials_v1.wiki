@@ -1,0 +1,62 @@
+## Open Log Artemis (OLA) Setup
+The OLA is an Sparkfun open-source data logger that is can interface with our Bar02 pressure transducer. Before updating the OLA settings, make sure you have the latest OLA firmware using the Artemis Firmware Uploader available at this link. https://learn.sparkfun.com/tutorials/openlog-artemis-hookup-guide/updating-firmware. 
+
+Use a terminal program like Putty to access the OLA setup menu (baud rate to connect initially: 115200).
+
+### Main Menu
+You will land on a main menu screen that looks like this. Type the number of the menu you want then hit enter to access different configuration menus.
+
+![MainMenu](https://user-images.githubusercontent.com/89156971/145881014-91dc98bc-6656-4345-a347-80543451495f.JPG)
+
+### Menu 1: Configure Terminal Output
+Our group uses the following settings for OLAs deployed in the field. Below are notes on some settings that you might consider changing.
+* _5) Set Log Rate in seconds between readings:_ We log data every 6 minutes in the field, but during OLA setup you should have this set at every 4 or 5 seconds to keep the device from going into sleep mode between readings.
+* _15) Use Pin 11 to control fast/slow logging:_ If you use a float switch or something similar to increase logging frequency when the water level passes a certain threshold, set this option to Yes. Chose No for a consistent logging frequency.
+* _18) Slow logging interval (seconds):_ If you are changing logging frequencies as described in 15, this setting controls that slow logging interval.
+* _21) Minimum awake time between sleeps:_ Set this to the maximum value (currently 3000 ms) to keep to OLA from sleeping during setup. 
+
+![Screen1](https://user-images.githubusercontent.com/89156971/146026613-9aca6def-9f6a-4fc4-b815-a10d6891188a.png)
+
+### Menu 2: Configure Time Stamp
+Our group uses the following settings for OLAs deployed in the field. Below are notes on some settings that you might consider changing.
+* _6) Manually set RTC time:_ This setting should be updated and double-checked before every deployment. Our group logs time/date in EST year-round.
+* _9) Local offset from UTC:_ EST time is five hours behind UTC time, but your offset will vary depending on the time zone you work in.
+
+![Screen2](https://user-images.githubusercontent.com/89156971/146029991-bb580589-d3a6-4cc5-a4e5-33a9436630f6.png)
+
+### Menu 3: Configure IMU
+The OLA data logger is compatible with many non-pressure sensors. We disable the functionalities that do not pertain to our data.
+
+![Screen3](https://user-images.githubusercontent.com/89156971/146031294-311bb24f-018d-4dc3-b36a-d1796619dbf8.png)
+
+### Menu 4: Configure Digital Logging
+This menu is left at its default settings.
+
+![Screen4](https://user-images.githubusercontent.com/89156971/146032222-aca1992e-74f8-45f2-92e0-7046923ea72b.png)
+
+### Menu 5: Configure Analog Logging
+Analog logging set to track battery voltage (up to a maximum of 6V).
+
+![Screen5](https://user-images.githubusercontent.com/89156971/146032328-040745db-3854-4dab-a02c-25b806132ef3.png)
+
+### Menu 6: Configure Attached Devices
+We only need to update the setting for _1) MS5837 (BAR30 / BAR02) Pressure Sensor (0x76)_.
+### Menu 6.1: Configure MS5837 Pressure Sensor
+We only care about raw pressure and temperature data from the sensor, so options 4-7 related to pressure to depth conversions are not needed.
+![Screen6 1](https://user-images.githubusercontent.com/89156971/146033596-3c0bc4b0-c638-4a0e-977d-3f044f0ebc53.png)
+
+## Bluetooth Setup - SparkFun Bluetooth Modem BlueSMiRF Silver
+Note: BlueSMiRF BT module is a retired product. Future sensors will use a different bluetooth module.
+
+* Set OLA-USB host connection baud rate to 57600.
+* Establish BT connection between BlueSMiRf board and Raspberry Pi
+* Connect to BlueSMiRF board using minicom on the Raspbeery Pi ('mini' is set as the alias for minicom)
+* Enter '$$$' to enter command mode of BlueSMiRF within 60 sec of boot up (although the timeout appears to be set to infinite for always allowing command mode by default)
+* Local echo is off by default. Use ‘+’ in command mode to toggle on local echo
+* Set BlueSMiRF baud rate to 57600 with ‘SU,57’ command
+* Set bluetooth module name to something: ‘SN,SunnyD_BT’
+* Set up Deep Sleep mode on blue smiRF with ‘SW,8320’ command
+* Type ‘---’ to exit command mode 
+
+
+
