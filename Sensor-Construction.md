@@ -71,7 +71,39 @@ The current design uses the Adafruit Bluefruit LE UART Friend board.
 * Solder the 8-pin header on the BLE board by inserting it into the 8 holes on the BLE, long pin side up. Try to get the header pins perpendicular. 
 * Attach BLE board to electronics carrier using 2 small (M2.5) bolts. (I think that the holes are smaller and the M3’s won’t work, but not sure.)
 
-### Pressure Sensor
+### Electronics Cable
+The electronics cable connects the OLA, the BLE board, the batteries, and optionally the float switch. The connectors pictured are, from left to right, battery connector, (optional) float switch connector, OLA connector, and BLE board connector.
+
+![Picture1](https://user-images.githubusercontent.com/89156971/146395275-15733a4f-4b3e-4d86-b3b1-e65c964180fb.png)
+
+The connectors pictured are, from left to right, battery connector, (optional) float switch connector, OLA connector, and BLE board connector.
+
+* All wires can be small gage (28-22 gage or so)
+* Lengths from OLA to BLE can be around 6” (the boards are mounted quite close to one another)
+* Power and float switch wires are best made a bit longer (8”-10” or so) to allow making connections during assembly
+
+Color assignments for the wire are as follows (Tx means Transmit, Rx means Receive): 
+* Black: Ground
+* Red: Power
+* Green: OLA Tx (BLE Rx)
+* Yellow: OLA Rx (BLE Tx)
+* Brown: Float switch signal
+
+Connections are made as per the following diagram
+![Picture2](https://user-images.githubusercontent.com/89156971/146396725-146ad8e3-7dbf-4a89-9130-553ff169306c.png)
+
+* The battery connector comes with pigtails (wires already installed)
+* All wires going into Dupont connectors get female socket connectors crimped on them
+* Multiple wires can be attached to a single Dupont connector (e.g. OLA GND) by crimping a single short piece of wire to the connector, strategically placing some shrink tubing on the short wire, soldering the multiple wires to the short wire, and then covering with shrink tubing (not in picture).
+* When crimping, it may be necessary to crimp once with the larger die, then again with the smaller. Note that the connectors have two sets of arms which wrap around the wire when crimped. One set wraps around the conductor, and one around the insulator. Wire goes in on the left side (if you are a right handed).
+* Make sure each pin is properly seated and locked by giving it a light pull after insertion.
+* Insert 8 pin connectors onto OLA and BLE boards. Connectors aren’t polarized, so make sure orientation is correct and shroud isn’t offset from pins.
+
+If using float switch:
+* Attach one black and one brown wire to wires coming from float switch (through epoxy) long enough to pass through other end of sensor housing
+* Crimp male Dupont connectors on the black & brown ends and insert into a 2 position shroud.
+
+## Pressure Sensor
 The wires from the red Bar02 pressure sensor must be soldered to wires that connect to the OLA data logger.
 
 Extend enough wires to the sensor so that it can be easily connected to the OLA during assembly. The length of wire used will depend on the length of ½” PVC. Use enough wire so that the cable reaches comfortably out the end of the ½” PVC housing for ease of assembly.
@@ -101,7 +133,16 @@ Install sensor in the 1" PVC threaded plug
 * Once the sensor is screwed inside the housing, needle nose pliers can be used to tighten.
 * Apply non-hardening thread sealant to threads of the plug and screw into 1” NPT to 1” Socket connect adapter
 
+## Final Sensor Assembly
+If using float switch:
+* Attach float switch to 3D-printed float switch carrier with two 8-32 x 1” stainless steel machine screws and add two 8-32 nylock nuts.
+* Attach float switch carrier to ½” pipe.
 
+* Insert battery packs into long end of housing.  If using float switch, keep float switch wire accessible.
+* If not using float switch, attach rubber Quik Cap to end of housing with batteries.
+* Insert electronics carrier board while connecting sensor cable, battery cable, and optionally float switch.
+* Insert desiccant and foam padding to eliminate internal movement.
+* Attach second rubber Quik Cap to open end of housing.
 
 
 
