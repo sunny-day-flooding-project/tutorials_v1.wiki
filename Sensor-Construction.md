@@ -46,14 +46,15 @@ Cut PVC pipe pieces in the following lengths:
 * ½" PVC for down-tube (length determined by stormwater infrastructure depth)
 
 Glue PVC parts together:
-* If using float switch, glue PVC cap with float switch wires to one end of battery-length PVC
-* Glue that piece to end of PVC tee
-* Glue electronics side piece to the other end of the tee
-* Insert 3D printed indexing part up from bottom of ½” hole in tee (big side up)
-* Glue short ½” piece to PVC tee
-* Glue ½" union to end of short ½” piece with the female part up (like the picture at the start of the manual)
-* For the sensor (bottom) end, glue the 1” to ½” reducing adapter to the _1” NPT to 1” Socket connect adapter_ (note that the italicized part is all one piece)
-* Glue ½” PVC tube (the long one) which has been cut to the correct length or longer to the 1” to ½” reducing adapter
+_If using float switch, follow steps in italics_
+* _Glue PVC cap with float switch wires to one end of battery-length PVC._
+* _Glue that piece to end of PVC tee._
+* Glue electronics side piece to the other end of the tee.
+* Insert 3D printed indexing part up from bottom of ½” hole in tee (big side up).
+* Glue short ½” piece to PVC tee.
+* Glue ½" union to end of short ½” piece with the female part up (like the picture at the start of the manual).
+* For the sensor (bottom) end, glue the 1” to ½” reducing adapter to the _1” NPT to 1” Socket connect adapter_ (note that the italicized part is all one piece).
+* Glue ½” PVC tube (the long one) which has been cut to the correct length or longer to the 1” to ½” reducing adapter.
 * _If_ ½” tube has been cut to the correct length, glue the remaining part of the ½” union (may still be attached to the tee) to the tube.  Otherwise, leave this un-glued until the correct length has been established. We recommend saving this step until just before sensor installation in the field to allow for last-minute adjustments to ½” PVC length.
 
 ## Electronics Carrier
@@ -78,9 +79,9 @@ The electronics cable connects the OLA, the BLE board, the batteries, and option
 
 The connectors pictured are, from left to right, battery connector, (optional) float switch connector, OLA connector, and BLE board connector.
 
-* All wires can be small gage (28-22 gage or so)
-* Lengths from OLA to BLE can be around 6” (the boards are mounted quite close to one another)
-* Power and float switch wires are best made a bit longer (8”-10” or so) to allow making connections during assembly
+* All wires can be small gage (28-22 gage or so).
+* Lengths from OLA to BLE can be around 6” (the boards are mounted quite close to one another).
+* Power and float switch wires are best made a bit longer (8”-10” or so) to allow making connections during assembly.
 
 Color assignments for the wire are as follows (Tx means Transmit, Rx means Receive): 
 * Black: Ground
@@ -89,18 +90,18 @@ Color assignments for the wire are as follows (Tx means Transmit, Rx means Recei
 * Yellow: OLA Rx (BLE Tx)
 * Brown: Float switch signal
 
-Connections are made as per the following diagram
+Connections are made as per the following diagram:
 ![Picture2](https://user-images.githubusercontent.com/89156971/146396725-146ad8e3-7dbf-4a89-9130-553ff169306c.png)
 
-* The battery connector comes with pigtails (wires already installed)
-* All wires going into Dupont connectors get female socket connectors crimped on them
+* The battery connector comes with pigtails (wires already installed).
+* All wires going into Dupont connectors get female socket connectors crimped on them.
 * Multiple wires can be attached to a single Dupont connector (e.g. OLA GND) by crimping a single short piece of wire to the connector, strategically placing some shrink tubing on the short wire, soldering the multiple wires to the short wire, and then covering with shrink tubing (not in picture).
 * When crimping, it may be necessary to crimp once with the larger die, then again with the smaller. Note that the connectors have two sets of arms which wrap around the wire when crimped. One set wraps around the conductor, and one around the insulator. Wire goes in on the left side (if you are a right handed).
 * Make sure each pin is properly seated and locked by giving it a light pull after insertion.
 * Insert 8 pin connectors onto OLA and BLE boards. Connectors aren’t polarized, so make sure orientation is correct and shroud isn’t offset from pins.
 
 If using float switch:
-* Attach one black and one brown wire to wires coming from float switch (through epoxy) long enough to pass through other end of sensor housing
+* Attach one black and one brown wire to wires coming from float switch (through epoxy) long enough to pass through other end of sensor housing.
 * Crimp male Dupont connectors on the black & brown ends and insert into a 2 position shroud.
 
 ## Pressure Sensor
@@ -131,14 +132,15 @@ Install sensor in the 1" PVC threaded plug
 * Drill a small starter hole to guide drilling a 10mm (or 25/64” on the step bit) hole in the center of the cap. 
 * Fasten the sensor into the hole.  Sensor O-ring goes on the outside of the cap.
 * Once the sensor is screwed inside the housing, needle nose pliers can be used to tighten.
-* Apply non-hardening thread sealant to threads of the plug and screw into 1” NPT to 1” Socket connect adapter
+* Apply non-hardening thread sealant to threads of the plug and screw into 1” NPT to 1” Socket connect adapter.
 
 ## Final Sensor Assembly
-If using float switch:
-* Attach float switch to 3D-printed float switch carrier with two 8-32 x 1” stainless steel machine screws and add two 8-32 nylock nuts.
-* Attach float switch carrier to ½” pipe.
+_If using float switch:_
+* _Attach float switch to 3D-printed float switch carrier with two 8-32 x 1” stainless steel machine screws and add two 8-32 nylock nuts._
+* _Attach float switch carrier to ½” pipe._
 
-* Insert battery packs into long end of housing.  If using float switch, keep float switch wire accessible.
+
+* Insert battery packs into long end of housing.  _If using float switch, keep float switch wire accessible._
 * If not using float switch, attach rubber Quik Cap to end of housing with batteries.
 * Insert electronics carrier board while connecting sensor cable, battery cable, and optionally float switch.
 * Insert desiccant and foam padding to eliminate internal movement.
