@@ -33,7 +33,8 @@ If not using float switch substitute a 3” “Quik cap” rubber end cap.
 * Drill two 1/8” holes in center of PVC cap for float switch wires. If the wires don’t fit through the hole drilled into the PVC pipe because of the solder blob, you can melt it down using the soldering rod.
 * Tie wires into knots so they won’t go anywhere while the epoxy is setting, you can use electrical tape to keep them together if you need to.
 
-![2 1](https://user-images.githubusercontent.com/89156971/146250186-aa8d48e0-7b2b-495a-b74f-c6d28a04520e.jpg)![2 2](https://user-images.githubusercontent.com/89156971/146250213-f95976af-2865-42d3-9ad1-3366c749f2da.png)
+![Picture32](https://user-images.githubusercontent.com/89156971/146569699-5aa7aed2-4046-4491-a25b-4554c453c823.JPG)
+
 * Fill inside of cap with epoxy around float switch wires taking care not to get any epoxy on sides of cap.
 
 ![3](https://user-images.githubusercontent.com/89156971/146251342-dc6d3744-3461-4d41-851a-19c8c10db177.jpg)
@@ -91,8 +92,8 @@ Color assignments for the wire are as follows (Tx means Transmit, Rx means Recei
 * Brown: Float switch signal
 
 Connections are made as per the following diagram:
-![Picture2](https://user-images.githubusercontent.com/89156971/146396725-146ad8e3-7dbf-4a89-9130-553ff169306c.png)
 
+![Picture2](https://user-images.githubusercontent.com/89156971/146396725-146ad8e3-7dbf-4a89-9130-553ff169306c.png)
 * The battery connector comes with pigtails (wires already installed).
 * All wires going into Dupont connectors get female socket connectors crimped on them.
 * Multiple wires can be attached to a single Dupont connector (e.g. OLA GND) by crimping a single short piece of wire to the connector, strategically placing some shrink tubing on the short wire, soldering the multiple wires to the short wire, and then covering with shrink tubing (not in picture).
@@ -100,7 +101,7 @@ Connections are made as per the following diagram:
 * Make sure each pin is properly seated and locked by giving it a light pull after insertion.
 * Insert 8 pin connectors onto OLA and BLE boards. Connectors aren’t polarized, so make sure orientation is correct and shroud isn’t offset from pins.
 
-If using float switch:
+_If using float switch:_
 * Attach one black and one brown wire to wires coming from float switch (through epoxy) long enough to pass through other end of sensor housing.
 * Crimp male Dupont connectors on the black & brown ends and insert into a 2 position shroud.
 
