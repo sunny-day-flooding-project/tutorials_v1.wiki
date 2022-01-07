@@ -101,7 +101,7 @@ Prepare power cord to attach to power supply ACL (alternating current load) and 
 
 Test power supply is working.
 * Remove power supply from DIN rail if necessary
-*Attached wires to power supply. White goes into opening labeled ACN and black goes into ACL. Use the screw to clamp wires down.
+* Attached wires to power supply. White goes into opening labeled ACN and black goes into ACL. Use the screw to clamp wires down.
 * Plug power supply into outlet.
 * Test power supply with voltmeter and adjust using screw to get outcoming voltage reading of 5.0 Volts
 * Unplug power.
