@@ -28,7 +28,7 @@
 
 ## Sensor Housing
 ### End cap penetration - ONLY if using float switch
-If not using float switch substitute a 3” “Quik cap” rubber end cap.
+If not using float switch substitute a “Quik cap” rubber end cap.
 
 * Drill two 1/8” holes in center of PVC cap for float switch wires. If the wires don’t fit through the hole drilled into the PVC pipe because of the solder blob, you can melt it down using the soldering rod.
 * Tie wires into knots so they won’t go anywhere while the epoxy is setting, you can use electrical tape to keep them together if you need to.
@@ -41,8 +41,8 @@ If not using float switch substitute a 3” “Quik cap” rubber end cap.
 
 ### PVC Housing
 Cut PVC pipe pieces in the following lengths:
-* 3” PVC (battery side of tee): 2.5” per battery pack – 0.5” (e.g., 3 battery packs --> 7”)
-* 3” PVC (electronics side of tee): 3” 
+* 2” PVC (battery side of tee): 7"
+* 2” PVC (electronics side of tee): 3” 
 * ½” PVC (tee to threaded ½” PVC connector): 2”
 * ½" PVC for down-tube (length determined by stormwater infrastructure depth)
 
@@ -76,13 +76,13 @@ The current design uses the Adafruit Bluefruit LE UART Friend board.
 ### Electronics Cable
 The electronics cable connects the OLA, the BLE board, the batteries, and optionally the float switch. The connectors pictured are, from left to right, battery connector, (optional) float switch connector, OLA connector, and BLE board connector.
 
-![Picture1](https://user-images.githubusercontent.com/89156971/146395275-15733a4f-4b3e-4d86-b3b1-e65c964180fb.png)
+![Capture](https://user-images.githubusercontent.com/89156971/149536145-6427a2ac-a4dd-4f2f-b534-e8c097c20662.JPG)
 
-The connectors pictured are, from left to right, battery connector, (optional) float switch connector, OLA connector, and BLE board connector.
+The connectors pictured are, from left to right, battery connector, (optional) float switch connector, OLA connector, and BLE board connector. Wires between the two connectors will be much shorter.
 
 * All wires can be small gage (28-22 gage or so).
 * Lengths from OLA to BLE can be around 6” (the boards are mounted quite close to one another).
-* Power and float switch wires are best made a bit longer (8”-10” or so) to allow making connections during assembly.
+* Power wires can be left at the length of the pigtail on the providing that the wires on the battery holder are long enough to easily reach outside the housing.
 
 Color assignments for the wire are as follows (Tx means Transmit, Rx means Receive): 
 * Black: Ground
@@ -93,12 +93,13 @@ Color assignments for the wire are as follows (Tx means Transmit, Rx means Recei
 
 Connections are made as per the following diagram:
 
-![Picture2](https://user-images.githubusercontent.com/89156971/146396725-146ad8e3-7dbf-4a89-9130-553ff169306c.png)
+![Capture1](https://user-images.githubusercontent.com/89156971/149536545-060e7cde-bd1c-4484-8089-cca448ce6d6e.JPG)
 * The battery connector comes with pigtails (wires already installed).
 * All wires going into Dupont connectors get female socket connectors crimped on them.
 * Multiple wires can be attached to a single Dupont connector (e.g. OLA GND) by crimping a single short piece of wire to the connector, strategically placing some shrink tubing on the short wire, soldering the multiple wires to the short wire, and then covering with shrink tubing (not in picture).
 * When crimping, it may be necessary to crimp once with the larger die, then again with the smaller. Note that the connectors have two sets of arms which wrap around the wire when crimped. One set wraps around the conductor, and one around the insulator. Wire goes in on the left side (if you are a right handed).
 * Make sure each pin is properly seated and locked by giving it a light pull after insertion.
+* Use label maker to make a label to go on the face of the shroud that does not have holes/gaps in it (“Inward” or “Outward” depending on how you insert the wires in the shroud).
 * Insert 8 pin connectors onto OLA and BLE boards. Connectors aren’t polarized, so make sure orientation is correct and shroud isn’t offset from pins.
 
 _If using float switch:_
