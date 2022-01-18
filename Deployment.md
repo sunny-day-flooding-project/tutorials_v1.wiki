@@ -1,4 +1,11 @@
-# What to Bring
+# Location Scouting
+* Screenshots of available WIFI networks and strength (e.g., use mobile app) 
+* Photos: grate; grate in relation to pole; note anything that will block the camera view (e.g., flags, trees) 
+* Power supply on pole; confirm that power is turned on and supplies power at all times
+* Test Bluetooth connection if possible 
+* IRB Wi-Fi in-person handouts, check office hours of local businesses for install day 
+
+# Deployment Day: What to Bring
 * Comms Box with pole mounting kit installed and labels placed
 * Pole mounting hardware
 * Sensor with labels placed on PVC
