@@ -1,0 +1,56 @@
+# What to Bring
+* Comms Box with pole mounting kit installed and labels placed
+* Pole mounting hardware
+* Sensor with labels placed on PVC
+* IRB handouts (if applicable)
+* Field laptop with necessary ports and cables (to connect to sensor/comms box for troubleshooting)
+* Computer monitor with adaptor; wireless keyboard and mouse (to connect to sensor/comms box for troubleshooting)
+* Cell phone with hotspot (Tip: connect Pi to hotspot ahead of time)
+* Ladder (check height of installation prior)
+* Extension cords
+* Grate lifting tool or crowbar
+* Traffic cones and safety vests
+* Stainless steal hose clamps and spare hose clamps (various sizes)
+* Zip ties and/or electrical tape to tidy power cord
+* PVC cutter, 1/2-in coupler, PVC cement (used for in field sensor length adjustment)
+* RTK GPS
+* USB-C cord (and small jumper cable if alkaline battery power sensor) for connecting to sensor directly
+* Voltmeter
+* Tool kit: assorted hand tools, cordless screw driver, measuring tape, hex keys, hand towel, sharpies, scissors
+* Medical emergency kit
+
+# Prior to Deployment
+* Label comms box and sensor; add components to catalog spreadsheet  
+* Set up database to receive data 
+* Verify comms box settings in ~/bin/config.ini, dataHandler.sh, webcam.sh 
+* Check for public WiFi and/or reach out locally to request use (if no WiFi, it will require a return trip when we get access) 
+* Test sensor connection over bluetooth 
+* Program sensor settings 
+* Remove large sensor test files (system will download all to catch up using a lot of battery) 
+* Fully charge sensor battery 
+
+# Installation
+## Comms Box
+1. On-site establish WiFi connectivity 
+* Enable cell hotspot so pi connects to it 
+* Connect field laptop to local wifi (best) or cell hotspot 
+* Power up box: either plug in somewhere, or open and hold power button a few seconds (power button is small button on far side of micro-usb connector) 
+* Connect via laptop realVNC to enter new ssid and pw manually into /etc/wpa_supplicant/wpa_supplicant.conf. Note: realVNC takes a couple minutes after power up to be ready and mistakes in wpa_supplicant can cause wifi to fail! 
+* Reboot 
+* Turn off cell phone hotspot during reboot 
+* Verify connectivity through local wifi 
+2. Test sensor connection over bluetooth 
+3. Install box on pole 
+4. Test Bluetooth range 
+5. Aim, focus and set zoom on camera. Verify by running ~/bin/webcam.sh to take picture or raspistill -t 0 -rot 270 after turning on direct capture mode in the VNC server 
+6. Enable dataHandler.sh and webcam.sh (if named with ‘.off’ extension, remove the extension)
+## Sensor
+1. Verify or correct sensor length for deployment location depth 
+2. Has sensor programming been verified (esp. sampling time and date/time)? Optionally leave sensor sampling quickly until fully installed.
+3. Power up sensor and hit reset button 
+4. Verify connection with comm box 
+5. Verify date/time and sampling rates are correct 
+6. Seal sensor 
+7. Measure accurately from bottom of sensor to top of tube (=distance below mounting point) 
+8. Install sensor. Re-verify connectivity. If sensor was left sampling quickly, set to correct sampling rate.
+9. Survey sensor package and surrounding area using RTK GPS
