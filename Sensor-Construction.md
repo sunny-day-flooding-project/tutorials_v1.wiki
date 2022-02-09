@@ -2,8 +2,7 @@
 ![1](https://user-images.githubusercontent.com/89156971/146249947-ada22808-51f2-4296-a001-b7cf75cd6dc7.png)
 
 ## Tools Needed
-* Saw to cut PVC pipe (A chop saw or equivalent work best on 3” PVC)
-* Ratcheting PVC cutter for ½” PVC
+* Ratcheting PVC cutter for 2" & ½” PVC
 * Drill
 * 1/8” bit for float switch wires
 * X-acto knife or similar
@@ -15,63 +14,47 @@
 
 ## Supplies Needed
 * PVC pipe primer and glue
-* Two-part epoxy (if using float switch)
 * Headers for OLA and Bluetooth module
 * Dupont connector crimp ends
 * Dupont connector shrouds
-* M3 x 6mm Hex head machine screws – used to screw the OLA into carrier (NOTE: M3’s don’t fit into Adafruit BLE board, so we may want to standardize on m2.5.  That could require a modification to the electronics carrier part so that the holes are still self-tapping.)
-* M2.5 x approx. 10mm to mound BLE board
-* If using float switch, 2 8-32 x 1” Stainless steel machine screws and nylock nuts
-* Battery packs
+* M2.5x12mm Hex head machine screws – to screw the OLA into carrier and mount BLE board 
 * Desiccant packs
 * Foam padding
 
 ## Sensor Housing
-### End cap penetration - ONLY if using float switch
-If not using float switch substitute a “Quik cap” rubber end cap.
-
-* Drill two 1/8” holes in center of PVC cap for float switch wires. If the wires don’t fit through the hole drilled into the PVC pipe because of the solder blob, you can melt it down using the soldering rod.
-* Tie wires into knots so they won’t go anywhere while the epoxy is setting, you can use electrical tape to keep them together if you need to.
-
-![Picture32](https://user-images.githubusercontent.com/89156971/146569699-5aa7aed2-4046-4491-a25b-4554c453c823.JPG)
-
-* Fill inside of cap with epoxy around float switch wires taking care not to get any epoxy on sides of cap.
-
-![3](https://user-images.githubusercontent.com/89156971/146251342-dc6d3744-3461-4d41-851a-19c8c10db177.jpg)
-
 ### PVC Housing
 Cut PVC pipe pieces in the following lengths:
 * 2” PVC (battery side of tee): 7"
-* 2” PVC (electronics side of tee): 3” 
-* ½” PVC (tee to threaded ½” PVC connector): 2”
-* ½" PVC for down-tube (length determined by stormwater infrastructure depth)
+* 2” PVC (electronics side of tee): 3.5” 
+* ½” PVC (tee to threaded ½” PVC connector): 2” [e.g., ‘short’]
+* ½" PVC for down-tube (length determined by stormwater infrastructure depth): [e.g., ‘long’]
 
-Glue PVC parts together:
-_If using float switch, follow steps in italics_
-* _Glue PVC cap with float switch wires to one end of battery-length PVC._
-* _Glue that piece to end of PVC tee._
-* Glue electronics side piece to the other end of the tee.
-* Insert 3D printed indexing part up from bottom of ½” hole in tee (big side up).
-* Glue short ½” piece to PVC tee.
-* Glue ½" union to end of short ½” piece with the female part up (like the picture at the start of the manual).
-* For the sensor (bottom) end, glue the 1” to ½” reducing adapter to the _1” NPT to 1” Socket connect adapter_ (note that the italicized part is all one piece).
-* Glue ½” PVC tube (the long one) which has been cut to the correct length or longer to the 1” to ½” reducing adapter.
-* _If_ ½” tube has been cut to the correct length, glue the remaining part of the ½” union (may still be attached to the tee) to the tube.  Otherwise, leave this un-glued until the correct length has been established. We recommend saving this step until just before sensor installation in the field to allow for last-minute adjustments to ½” PVC length.
+Glue PVC parts together --  _italicized parts refer to single PVC pieces_:
+* Glue _2” battery-length PVC (e.g., the 7" long piece)_ to one side of _PVC tee_ 
+* Glue _2” PVC electronics side piece (e.g., the 3.5” long piece)_ to the other end of the tee.
+* Insert _3D printed indexing_ part up from bottom of ½” hole in _tee_ (big side up).
+* Glue _short ½” piece_ to _PVC tee_.
+* Glue _½" union_ to end of _short ½” piece_ with the female part up (like the picture at the start of the manual).
+* For the sensor (bottom) end, glue the _1” to ½” reducing adapter_ to the _1” NPT to 1” Socket connect adapter_.
+* Glue _long ½” PVC down tube tube_ which has been cut to the correct length or longer to the _1” to ½” reducing adapter_.
+* **If** ½” tube has been cut to the correct length, glue the remaining part of the ½” union (may still be attached to the tee) to the tube.  Otherwise, leave this un-glued until the correct length has been established. We recommend saving this step until just before sensor installation in the field to allow for last-minute adjustments to ½” PVC length.
 
 ## Electronics Carrier
 ### Open Log Artemis (OLA)
 OLA sensor is delicate and susceptible to static discharge. Set on static mat or static free bag (the thing it came in).
 
-* _FOR THIS ALKALINE BATTERY VERSION ONLY_, use an x-acto knife or similar to cut the MEAS jumper on the OLA board (as described on https://learn.sparkfun.com/tutorials/openlog-artemis-hookup-guide/hardware-overview under the “VIN Pin” section).  The consequences of this are that the OLA will always need to be powered by battery or, in order to power the OLA from USB or the lithium battery port again, those pins will have to be connected back together (e.g. with a jumper).  Be certain that the battery is not connected if these pins are connected back together.
-* Solder the 8-pin header on the OLA board by inserting it into the 8 holes on the OLA, long pin side up. Try to get the header pins perpendicular. 
+* Use an x-acto knife or similar to cut the MEAS jumper on the OLA board (as described on https://learn.sparkfun.com/tutorials/openlog-artemis-hookup-guide/hardware-overview under the “VIN Pin” section).  The consequences of this are that the OLA will always need to be powered by battery or, in order to power the OLA from USB or the lithium battery port again, those pins will have to be connected back together (e.g. with a alligator clips or jumper caps).  Be certain that the battery is not connected if these pins are connected back together.
+* Use a voltmeter on Ohm setting to check resistance between the 2 connected pins – before cut, it should be 0 (no resistance), after the cut you should see a large reading (e.g., mega-ohm order of magnitude). 
+*Solder the 8-pin header on the OLA board by inserting it into the 8 holes on the OLA. The short pins should be on the micro-SD card side of the OLA board (e.g., the bottom side) -- the USB and other 2 connectors are on the top side of the OLA board. Try to get the header pins perpendicular.  
 * Insert formatted micro-SD card into OLA. Be careful so that the card holder on the sensor doesn’t fail, listen for the click.
-* Attach OLA to 3D_printed carrier with M3x6mm Socket head bolts so that USB-C and battery ports are facing outwards. Screws should self-tap into plastic. When securing any device, be careful to not over-tighten and strip the threads.
+* Attach OLA to 3D printed carrier with M2.5x8mm Socket head machine screws so that USB-C and battery ports are facing outwards. Screws should self-tap into plastic. (If not, or plastic is stripped, use nuts on the back.) When securing any device, be careful to not over-tighten and strip the threads. 
 
 ### Bluetooth (BLE) Board
 The current design uses the Adafruit Bluefruit LE UART Friend board.
 
-* Solder the 8-pin header on the BLE board by inserting it into the 8 holes on the BLE, long pin side up. Try to get the header pins perpendicular. 
-* Attach BLE board to electronics carrier using 2 small (M2.5) bolts. (I think that the holes are smaller and the M3’s won’t work, but not sure.)
+* Solder the 8-pin header on the BLE board by inserting it into the 8 holes on the BLE, long pin side of the header should be facing up on the top. BLE board the top side has the main module + switch; the bottom of the board is flat. Try to get the header pins perpendicular.  
+* Check that the switch on the top of the BLE board is set to UART mode (not CMD) 
+* Attach BLE board to electronics carrier using M2.5 Socket head machine screws. 
 
 ### Electronics Cable
 The electronics cable connects the OLA, the BLE board, the batteries, and optionally the float switch. The connectors pictured are, from left to right, battery connector, (optional) float switch connector, OLA connector, and BLE board connector.
