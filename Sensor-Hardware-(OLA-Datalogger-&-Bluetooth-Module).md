@@ -54,7 +54,7 @@ We only care about raw pressure and temperature data from the sensor, so options
 
 ### Menu 7: Configure Power Options
 
-<img width="329" alt="Capture6 2" src="https://user-images.githubusercontent.com/89156971/154556387-c848531e-a800-445e-8cb0-771f386603fe.PNG">
+<img width="345" alt="Capture7" src="https://user-images.githubusercontent.com/89156971/154557857-5ed681f8-b7c9-49f6-b12d-2dcd27a59fb4.PNG">
 
 ## Bluetooth Setup - SparkFun Bluetooth Modem BlueSMiRF Silver
 Note: BlueSMiRF BT module is a retired product. Future sensors will use a different bluetooth module.
