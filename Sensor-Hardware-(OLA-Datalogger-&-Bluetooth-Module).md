@@ -15,12 +15,12 @@ You will land on a main menu screen that looks like this. Type the number of the
 
 ### Menu 1: Configure Terminal Output
 Our group uses the following settings for OLAs deployed in the field. Below are notes on some settings that you might consider changing.
-* _5) Set Log Rate in seconds between readings:_ We log data every 6 minutes in the field, but during OLA setup you should have this set at every 4 or 5 seconds to keep the device from going into sleep mode between readings.
+* _5) Set Log Rate in seconds between readings:_ We log data every 6 minutes in the field.
 * _15) Use Pin 11 to control fast/slow logging:_ If you use a float switch or something similar to increase logging frequency when the water level passes a certain threshold, set this option to Yes. Chose No for a consistent logging frequency.
 * _18) Slow logging interval (seconds):_ If you are changing logging frequencies as described in 15, this setting controls that slow logging interval.
-* _21) Minimum awake time between sleeps:_ Set this to 15000 ms. 
+* _21) Minimum awake time between sleeps:_ 15000 ms. The total of 15 seconds allows 5 extra seconds compared to setting 6.2.3 after the sample to both transmit the data via BLE and give an opportunity to interrupt the OLA before it goes back to sleep.
 
-<img width="586" alt="Capture" src="https://user-images.githubusercontent.com/89156971/154549925-06ca2cbb-fb4a-4a13-9ead-47544e0dd3ec.PNG">
+<img width="580" alt="Capture1" src="https://user-images.githubusercontent.com/89156971/154560397-4508a338-c90a-423d-8dbc-74f624b3a4d7.PNG">
 
 ### Menu 2: Configure Time Stamp
 Our group uses the following settings for OLAs deployed in the field. Below are notes on some settings that you might consider changing.
@@ -50,9 +50,15 @@ We only care about raw pressure and temperature data from the sensor, so options
 ![Screen6 1](https://user-images.githubusercontent.com/89156971/146033596-3c0bc4b0-c638-4a0e-977d-3f044f0ebc53.png)
 
 ### Menu 6.2: Configure QWIIC Bus
-* _3) Minimum awake time between sleeps:_ Set this to 10000 ms. 
+* _3) Minimum awake time between sleeps:_ 10000 ms. OLA wakes up the BLE module, the 10s allows time for a connection to be made and the software on the gateway to recognize that the connection is there.
+
+<img width="329" alt="Capture6 2" src="https://user-images.githubusercontent.com/89156971/154556387-c848531e-a800-445e-8cb0-771f386603fe.PNG">
 
 ### Menu 7: Configure Power Options
+* _1) Turn off QWIIC bus power:_ Yes
+* _3) Power LED during sleep:_ Disabled
+* _4) Low battery voltage detection:_ Enabled
+* _5) Low Battery Threshold (V):_ 3.2 V
 
 <img width="345" alt="Capture7" src="https://user-images.githubusercontent.com/89156971/154557857-5ed681f8-b7c9-49f6-b12d-2dcd27a59fb4.PNG">
 
