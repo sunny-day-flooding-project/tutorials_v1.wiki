@@ -20,7 +20,7 @@ Our group uses the following settings for OLAs deployed in the field. Below are 
 * _18) Slow logging interval (seconds):_ If you are changing logging frequencies as described in 15, this setting controls that slow logging interval.
 * _21) Minimum awake time between sleeps:_ Set this to the maximum value (currently 3000 ms) to keep to OLA from sleeping during setup. 
 
-![Screen1](https://user-images.githubusercontent.com/89156971/146026613-9aca6def-9f6a-4fc4-b815-a10d6891188a.png)
+<img width="586" alt="Capture" src="https://user-images.githubusercontent.com/89156971/154549925-06ca2cbb-fb4a-4a13-9ead-47544e0dd3ec.PNG">
 
 ### Menu 2: Configure Time Stamp
 Our group uses the following settings for OLAs deployed in the field. Below are notes on some settings that you might consider changing.
