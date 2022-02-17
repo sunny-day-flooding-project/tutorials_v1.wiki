@@ -52,6 +52,8 @@ We only care about raw pressure and temperature data from the sensor, so options
 ### Menu 6.2: Configure QWIIC Bus
 * _3) Minimum awake time between sleeps:_ Set this to 10000 ms. 
 
+### Menu 7: Configure Power Options
+
 <img width="329" alt="Capture6 2" src="https://user-images.githubusercontent.com/89156971/154556387-c848531e-a800-445e-8cb0-771f386603fe.PNG">
 
 ## Bluetooth Setup - SparkFun Bluetooth Modem BlueSMiRF Silver
