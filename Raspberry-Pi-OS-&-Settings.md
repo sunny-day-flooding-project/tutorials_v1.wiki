@@ -14,7 +14,7 @@ By downloading and running the image file, you can bypass the setup for OS, Cust
 * Follow the instructions from Tom’s hardware (halfway down on the webpage) _Writing Your Raspberry Pi Disk Image to a Card_ to burn the custom OS image file to the SD card.
 * After writing .img file to SD card, insert it into the PI. The metal should face the board, and the piece should click into place.
 * Connect your monitor and keyboard using the Pi USB inputs. Connect the Pi to a monitor using the microHDMI port on the Pi.
-* Find little black power button on the Pi next to the USB-C connection to battery. Hold for 3 seconds to turn on. You should see lights change and a desktop pop up on your monitor.
+* Find the very small black power button on the UPS next to the USB-C connection to battery, it should be just inside of the USB-C connection. Note this does not refer to the big black power button located on the fan. Hold for 3 seconds to turn on. You should see lights change and a desktop pop up on your monitor.
 
 ## Internet and Bluetooth Connections
 After you write the image to the Raspberry Pi disk, you can set up the Bluetooth connection between the Raspberry Pi and the OLA datalogger/Bluetooth module.
