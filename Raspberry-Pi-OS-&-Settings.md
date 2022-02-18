@@ -16,9 +16,10 @@ By downloading and running the image file, you can bypass the setup for OS, Cust
 * Connect your monitor and keyboard using the Pi USB inputs. Connect the Pi to a monitor using the microHDMI port on the Pi.
 * Find the very small black power button on the UPS next to the USB-C connection to battery, it should be just inside of the USB-C connection. Note this does not refer to the big black power button located on the fan. Hold for 3 seconds to turn on. You should see lights change and a desktop pop up on your monitor.
 
-## Internet and Bluetooth Connections
-After you write the image to the Raspberry Pi disk, you can set up the Bluetooth connection between the Raspberry Pi and the OLA datalogger/Bluetooth module.
+## Internet, VNC and Bluetooth Connections
+After you write the image to the Raspberry Pi disk, you can set up the Bluetooth connection between the Raspberry Pi and the OLA datalogger/Bluetooth module. You can also set up a WiFi connect, then enable VNC services.
 * Connect to an internet connection via the Pi WiFi settings.
+* After an internet connection is established, the VNC viewer icon will pop up in the upper right corner of the screen. Select the sign-in option on the VNC landing page to add the Pi to your VNC network.
 * Open the Bluetooth menu on the Pi and search for devices. If your OLA datalogger & Bluetooth module are powered on, configured, and nearby, you should find it in the device list.
 * Right click the name of your OLA/Bluetooth module in the list and select _pair and trust_.
 * Connect the Bluetooth module via the serial port /dev/rfcomm0. The connection is now saved such that the Pi will not forget it.
