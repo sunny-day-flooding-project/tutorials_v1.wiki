@@ -15,12 +15,13 @@ You will land on a main menu screen that looks like this. Type the number of the
 
 ### Menu 1: Configure Terminal Output
 Our group uses the following settings for OLAs deployed in the field. Below are notes on some settings that you might consider changing.
+* _3) Set Terminal Baud Rate:_ 9600
 * _5) Set Log Rate in seconds between readings:_ We log data every 6 minutes in the field.
 * _15) Use Pin 11 to control fast/slow logging:_ If you use a float switch or something similar to increase logging frequency when the water level passes a certain threshold, set this option to Yes. Chose No for a consistent logging frequency.
 * _18) Slow logging interval (seconds):_ If you are changing logging frequencies as described in 15, this setting controls that slow logging interval.
 * _21) Minimum awake time between sleeps:_ 15000 ms. The total of 15 seconds allows 5 extra seconds compared to setting 6.2.3 after the sample to both transmit the data via BLE and give an opportunity to interrupt the OLA before it goes back to sleep.
 
-<img width="580" alt="Capture1" src="https://user-images.githubusercontent.com/89156971/154560397-4508a338-c90a-423d-8dbc-74f624b3a4d7.PNG">
+<img width="585" alt="Capture1" src="https://user-images.githubusercontent.com/89156971/154976654-376afae5-df2a-43e2-843e-7527277e715d.PNG">
 
 ### Menu 2: Configure Time Stamp
 Our group uses the following settings for OLAs deployed in the field. Below are notes on some settings that you might consider changing.
