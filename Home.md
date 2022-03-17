@@ -1,7 +1,7 @@
 Here are our available tutorials organized by type:
 
-## Logger
+## Hardware
 
-## Gateway
+## Deployed Software
 
-## Cloud
+## Cloud Software
