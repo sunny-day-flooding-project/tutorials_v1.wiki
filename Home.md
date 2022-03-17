@@ -1,3 +1,7 @@
-Welcome to the SunnyD_TutorialWikis wiki!
+Here are our available tutorials organized by type:
 
-I have created a new page for each of the documentation write-ups.
+## Hardware
+
+## Deployed software
+
+## Cloud software
