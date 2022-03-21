@@ -63,18 +63,11 @@ We only care about raw pressure and temperature data from the sensor, so options
 
 <img width="345" alt="Capture7" src="https://user-images.githubusercontent.com/89156971/154557857-5ed681f8-b7c9-49f6-b12d-2dcd27a59fb4.PNG">
 
-## Bluetooth Setup - SparkFun Bluetooth Modem BlueSMiRF Silver
-Note: BlueSMiRF BT module is a retired product. Future sensors will use a different bluetooth module.
-
-* Set OLA-USB host connection baud rate to 57600.
-* Establish BT connection between BlueSMiRf board and Raspberry Pi
-* Connect to BlueSMiRF board using minicom on the Raspbeery Pi ('mini' is set as the alias for minicom)
-* Enter '$$$' to enter command mode of BlueSMiRF within 60 sec of boot up (although the timeout appears to be set to infinite for always allowing command mode by default)
-* Local echo is off by default. Use ‘+’ in command mode to toggle on local echo
-* Set BlueSMiRF baud rate to 57600 with ‘SU,57’ command
-* Set bluetooth module name to something: ‘SN,SunnyD_BT’
-* Set up Deep Sleep mode on blue smiRF with ‘SW,8320’ command
-* Type ‘---’ to exit command mode 
+## Bluetooth Setup - Adafruit Bluefruit LE UART Friend
+Before connecting to the BLE board to the gateway, confirm that the firmware on the board is up to date.
+* Install Bluefruit Connect app on your mobile device.
+* Connect your mobile device to the BLE board and check for firmware updates.
+* If firmware updates for the board are available, accept them.
 
 
 
