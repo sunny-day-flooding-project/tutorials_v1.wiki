@@ -73,7 +73,7 @@ Put the Pi stack on the DIN rail. See Attaching equipment to the DIN rail sectio
 
 ## Camera
 * Attach the 3D printed camera mount to the DIN rail. Attach the DIN rail connector to the bottom of the camera mount. Use two M4x16 screws and hex nuts with an Allen wrench and pliers to install. Attach the 3D printed camera mount to the DIN rail.
-* Unlock/pinch the ribbon holder and attach the ribbon to the camera. Minimize bends in the ribbon.
+* Unlock/pinch the ribbon holder and attach the ribbon to the camera, with the metal contacts facing the camera board. Minimize bends in the ribbon.
 * Attach the ball mount to the Pi camera. 
 
 ![Picture21](https://user-images.githubusercontent.com/89156971/146411013-dd85829b-6e94-435a-8277-2bbcdc0bf204.png)
