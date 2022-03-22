@@ -1,4 +1,10 @@
-Here are our available tutorials organized by type and in the recommended order of completion. You can find this list in the sidebar while on any tutorial page.
+# Welcome
+
+Here are the available tutorials to build components of the Sunny Day Flooding Sensors (SuDS) framework. 
+
+For more information about SuDS, check out this repo's [README](https://github.com/sunny-day-flooding-project/tutorials) or our [project website](https://tarheels.live/sunnydayflood/).
+
+The tutorials are organized by type and in the recommended order of completion. You can find this list in the sidebar while on any tutorial page.
 
 ## Construction 🔧
 1. [Sensor construction](../wiki/Sensor-Construction)
