@@ -1,7 +1,7 @@
 Here are our available tutorials organized by type:
 
-## Hardware
+## Construction
 
-## Deployed Software
+## Set up for deployed hardware
 
-## Cloud Software
+## Configuring cloud software
