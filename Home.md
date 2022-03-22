@@ -1,7 +1,14 @@
 Here are our available tutorials organized by type:
 
 ## Construction
+- [Sensor construction](../Sensor-Construction)
+- [Communications box construction](../Communications-Box-Construction)
 
-## Set up for deployed hardware
+## Setup
+- [Sensor setup](../Sensor-Setup)
+- [Communications box setup](../Communications-Box-Setup)
+- [Calibration](../Calibration)
+- [Cloud setup](../Cloud-Setup)
 
-## Configuring cloud software
+## Deployment
+- [Deployment](../Deployment)
