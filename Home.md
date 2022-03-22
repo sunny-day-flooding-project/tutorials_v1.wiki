@@ -12,5 +12,3 @@ Here are our available tutorials organized by type and in the recommended order 
 
 ## Deployment 🌊
 7. [Deployment](../Deployment)
-
-8. Celebrate! 🎉
