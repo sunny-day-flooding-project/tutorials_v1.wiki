@@ -1,7 +1,13 @@
 ## Materials Required
 * USB-A to USB-C cable
-* Sparkfun OpenLog Artemis datalogger
+* Sparkfun OpenLog Artemis (OLA) datalogger
 * Bluetooth module
+* Jumper shunt
+
+## Powering and Connecting to the OLA
+Since the MEAS jumper on the OLA was cut during sensor construction, we will need to use a jumper shunt to re-establish the MEAS connection when powering the OLA from a computer during setup. Configure the OLA as shown in the image below with the jumper on the two MEAS prongs and with NO BATTERIES installed. Then connect your computer to the OLA using the USB-A to USB-C cable.
+
+![markup_Inked20220328_101829_LI](https://user-images.githubusercontent.com/89156971/160420837-d20336b3-e5c4-4950-b80f-b721f3ebafe1.jpg)
 
 ## Open Log Artemis (OLA) Setup
 The OLA is an Sparkfun open-source data logger that is can interface with our Bar02 pressure transducer. Before updating the OLA settings, make sure you have the latest OLA firmware using the Artemis Firmware Uploader available at this link. https://learn.sparkfun.com/tutorials/openlog-artemis-hookup-guide/updating-firmware. 
