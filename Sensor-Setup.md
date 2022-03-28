@@ -12,7 +12,7 @@ Since the MEAS jumper on the OLA was cut during sensor construction, we will nee
 ## Open Log Artemis (OLA) Setup
 The OLA is an Sparkfun open-source data logger that is can interface with our Bar02 pressure transducer. Before updating the OLA settings, make sure you have the latest OLA firmware using the Artemis Firmware Uploader available at this link. https://learn.sparkfun.com/tutorials/openlog-artemis-hookup-guide/updating-firmware. 
 
-Use a terminal program like Putty or SecureCRT (available at UNC) to access the OLA setup menu (baud rate to connect initially: 115200).
+Use a terminal program like Putty or SecureCRT (available at UNC) to connect to the OLA with a USB-C cable. The connection should be serial with a baud rate of 115200 (for now). If it works, it should start printing information to the terminal window. To get to the OLA setup menu press any key. 
 
 ![Picture1](https://user-images.githubusercontent.com/40368514/160422894-b07d9a44-6e73-4871-9a9a-e51cdf643948.png)
 ![Picture2](https://user-images.githubusercontent.com/40368514/160422913-ce1c0d5c-cddb-40e3-98e4-43c33cd54bf9.png)
