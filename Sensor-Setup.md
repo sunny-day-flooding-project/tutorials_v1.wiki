@@ -14,6 +14,9 @@ The OLA is an Sparkfun open-source data logger that is can interface with our Ba
 
 Use a terminal program like Putty or SecureCRT (available at UNC) to access the OLA setup menu (baud rate to connect initially: 115200).
 
+![Picture1](https://user-images.githubusercontent.com/40368514/160422894-b07d9a44-6e73-4871-9a9a-e51cdf643948.png)
+![Picture2](https://user-images.githubusercontent.com/40368514/160422913-ce1c0d5c-cddb-40e3-98e4-43c33cd54bf9.png)
+
 ### Main Menu
 You will land on a main menu screen that looks like this. Type the number of the menu you want then hit enter to access different configuration menus.
 
