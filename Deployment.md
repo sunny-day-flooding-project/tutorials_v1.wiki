@@ -5,26 +5,27 @@
 * Test Bluetooth connection if possible 
 * IRB Wi-Fi in-person handouts, check office hours of local businesses for install day 
 
-# Deployment Day: What to Bring
-* Comms Box with pole mounting kit installed and labels placed
-* Pole mounting hardware
-* Sensor with labels placed on PVC
-* IRB handouts (if applicable)
-* Field laptop with necessary ports and cables (to connect to sensor/comms box for troubleshooting)
-* Computer monitor with adaptor; wireless keyboard and mouse (to connect to sensor/comms box for troubleshooting)
-* Cell phone with hotspot (Tip: connect Pi to hotspot ahead of time)
-* Ladder (check height of installation prior)
-* Extension cords
-* Grate lifting tool or crowbar
-* Traffic cones and safety vests
-* Stainless steal hose clamps and spare hose clamps (various sizes)
-* Zip ties and/or electrical tape to tidy power cord
-* PVC cutter, 1/2-in coupler, PVC cement (used for in field sensor length adjustment)
-* RTK GPS
-* USB-C cord (and small jumper cable if alkaline battery power sensor) for connecting to sensor directly
-* Voltmeter
-* Tool kit: assorted hand tools, cordless screw driver, measuring tape, hex keys, hand towel, sharpies, scissors
-* Medical emergency kit
+# Deployment Field Kit
+* Sensors:
+    * Comms Box with pole mounting kit installed and labels placed
+    * Pole mounting hardware (bring stainless steel hose clamps of assorted sizes)
+    * Pressure Logger (w/ labels, batteries, desiccant) 
+* Other tech:
+    * Field Laptop and Notebook (plus charger)
+    * Monitor (including adapter) and keyboard for pi (in case something goes wrong) 
+    * Cell phone with hotspot (tip: connect Pi to hotspot ahead of time) 
+    * RTK GPS + chargers 
+    * extension cords (e.g., 12 ft) 
+    * USB-C cord (and small jumper cable if alkaline battery powered sensor) in case we need to talk to sensor directly 
+    * Micro-HDMI to Micro-HDMI (or HDMI depending on what the monitor accepts) cable 
+* Toolbox:
+    * Assorted hand tools, cordless driver (5/16 bit), measuring tape, hex keys set (metric and English)/multitool, electrical tape, sharpie, scissors, needle nose pliers, super lube, hose clamps and spare hose clamps, zip ties and/or electrical tape to tidy power cord, tape measurer, PVC cutter, ½” coupler, PVC Cement (e.g., for sensor length adjustment in the field), voltmeter (to check for power) 
+    * Field solder supplies: heat gun, solder pieces 
+* Health and Safety:
+    * Traffic cones, safety vests, gloves, table, chairs, hand towel, paper towels, medical emergency kit 
+* Large Items:
+    * Ladder, grate-lifting tool, crowbar
+    * Tool belt, bucket for carrying gross stuff
 
 # Prior to Deployment
 * Label comms box and sensor; add components to catalog spreadsheet  
