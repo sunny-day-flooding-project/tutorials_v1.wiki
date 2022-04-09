@@ -30,4 +30,19 @@ When powering the OLA off of batteries, **MAKE SURE THE BATTERIES ARE INSTALLED 
     * Go online and get the **atmospheric pressure** in the area you are completing calibration if a gauge is not in the room (mbar)
     * Record the **max calibration depth** (cm)
 
- 
+# Analyzing the Data
+1. Create new folder for sensor
+* Make a copy of the calibration spreadsheet and put it in this folder.
+* Download and save raw data output from logger 
+* Update master logger spreadsheet
+2. Import logger data into the “Raw Data” tab of the calibration spreadsheet. There should be 10 columns:
+* rtcDate – date measurement was taken if properly setup (MM/DD/YY)
+* rtcTime – time measurement was taken (HH:MM:SS)
+* VIN - volts
+* aX, aY, aZ
+* imu_degC – OLA temperature
+* mbar – pressure 
+* degC – temperature in degree Celsius
+* depth_m – depth of measurement in meters
+* alt_m
+* count – observation number
