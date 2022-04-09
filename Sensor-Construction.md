@@ -88,14 +88,25 @@ The current design uses the Adafruit Bluefruit LE UART Friend board.
 * Apply non-hardening thread sealant to threads of cap and screw into 1” NPT to 1” Socket connect adapter 
 
 ### QWICC Adapter
+Solder 3” red wire to power (3.3V) and 3” black wire to ground (GND) on QWIIC adapter. Crimp the other end of the red wire with a female Dupont connector. The other end of the black wire is soldered to two 2” black wires (see picture). Female Dupont connector crimps are placed on the ends of the two black wires to connect to the BLE board. 
 
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/69706727/162589525-c3ad357a-f9e5-490a-876e-050c49688f06.png">
+
+The QWICC adapted is joined to the OLA board by a two-sided QWICC cable. 
+
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/69706727/162589545-1758589f-69e4-4e83-a650-e4fa5c258b26.png">
+
+### Battery Holder
+* Cut 8” of black wire and solder to the outside end of the battery holder.
+
+<img width="222" alt="image" src="https://user-images.githubusercontent.com/69706727/162589559-0775dac1-088b-4572-bb3d-fcfc9e46e0e5.png">
+
+* Solder the black connecter adapter to the 8” wire and the red connected adapter to the other (inside) side of the battery holder.
 
 ### Electronics Cable
-The electronics cable connects the OLA, the BLE board, the batteries, and optionally the float switch. The connectors pictured are, from left to right, battery connector, (optional) float switch connector, OLA connector, and BLE board connector.
+The electronics cable connects the OLA, the BLE board, the batteries, and optionally the float switch.
 
-![Capture](https://user-images.githubusercontent.com/89156971/149536145-6427a2ac-a4dd-4f2f-b534-e8c097c20662.JPG)
-
-The connectors pictured are, from left to right, battery connector, (optional) float switch connector, OLA connector, and BLE board connector. Wires between the two connectors will be much shorter.
+<img width="451" alt="image" src="https://user-images.githubusercontent.com/69706727/162589577-6e10da46-bc67-4716-a5df-3d01453a6011.png">
 
 * All wires can be small gage (28-22 gage or so).
 * Lengths from OLA to BLE can be around 6” (the boards are mounted quite close to one another).
@@ -106,64 +117,25 @@ Color assignments for the wire are as follows (Tx means Transmit, Rx means Recei
 * Red: Power
 * Green: OLA Tx (BLE Rx)
 * Yellow: OLA Rx (BLE Tx)
-* Brown: Float switch signal
 
-Connections are made as per the following diagram:
-
-![Capture1](https://user-images.githubusercontent.com/89156971/149536545-060e7cde-bd1c-4484-8089-cca448ce6d6e.JPG)
-* The battery connector comes with pigtails (wires already installed).
 * All wires going into Dupont connectors get female socket connectors crimped on them.
-* Multiple wires can be attached to a single Dupont connector (e.g. OLA GND) by crimping a single short piece of wire to the connector, strategically placing some shrink tubing on the short wire, soldering the multiple wires to the short wire, and then covering with shrink tubing (not in picture).
+* The battery connector comes with pigtails (wires already installed).
+* Connections are to be made as per the following diagram
+* Multiple wires can be attached to a single Dupont connector (e.g. OLA GND) by crimping a single short piece of wire to the connector, strategically placing some shrink tubing on the short wire, soldering the multiple wires to the short wire, and then covering with shrink tubing.
+
+<img width="299" alt="image" src="https://user-images.githubusercontent.com/69706727/162589619-0670d89d-30b2-475e-b941-64b4e6a26369.png">
+
 * When crimping, it may be necessary to crimp once with the larger die, then again with the smaller. Note that the connectors have two sets of arms which wrap around the wire when crimped. One set wraps around the conductor, and one around the insulator. Wire goes in on the left side (if you are a right handed).
-* Make sure each pin is properly seated and locked by giving it a light pull after insertion.
 * Use label maker to make a label to go on the face of the shroud that does not have holes/gaps in it (“Inward” or “Outward” depending on how you insert the wires in the shroud).
+* Make sure each pin is properly seated and locked by giving it a light pull after insertion.
 * Insert 8 pin connectors onto OLA and BLE boards. Connectors aren’t polarized, so make sure orientation is correct and shroud isn’t offset from pins.
 
-_If using float switch:_
-* Attach one black and one brown wire to wires coming from float switch (through epoxy) long enough to pass through other end of sensor housing.
-* Crimp male Dupont connectors on the black & brown ends and insert into a 2 position shroud.
-
-## Pressure Sensor
-The wires from the red Bar02 pressure sensor must be soldered to wires that connect to the OLA data logger.
-
-Extend enough wires to the sensor so that it can be easily connected to the OLA during assembly. The length of wire used will depend on the length of ½” PVC. Use enough wire so that the cable reaches comfortably out the end of the ½” PVC housing for ease of assembly.
-
-Connectors (as shipped)
-* Grove connector, from the sensor (the wires are tinned, 4 conductor, <22 gage):
-o Black = ground
-o White = SDA (data)
-o Green = SCL (clock)
-o Red = power
-
-* Qwiic connector (goes to data logger): 
-o black = GND
-o red = 3.3V
-o blue = SDA
-o yellow = SCL
-
-To extend the wires, add heat shrink and solder wires in so that the following connections are made when complete:
-* Black (grove) --> black (qwiic)
-* White (grove) --> blue (qwiic)
-* Green (grove) --> yellow (qwiic)
-* Red (grove) --> red (qwiic)
-
-Install sensor in the 1" PVC threaded plug
-* Drill a small starter hole to guide drilling a 10mm (or 25/64” on the step bit) hole in the center of the cap. 
-* Fasten the sensor into the hole.  Sensor O-ring goes on the outside of the cap.
-* Once the sensor is screwed inside the housing, needle nose pliers can be used to tighten.
-* Apply non-hardening thread sealant to threads of the plug and screw into 1” NPT to 1” Socket connect adapter.
-
 ## Final Sensor Assembly
-_If using float switch:_
-* _Attach float switch to 3D-printed float switch carrier with two 8-32 x 1” stainless steel machine screws and add two 8-32 nylock nuts._
-* _Attach float switch carrier to ½” pipe._
-
-
-* Insert battery packs into long end of housing.  _If using float switch, keep float switch wire accessible._
-* If not using float switch, attach rubber Quik Cap to end of housing with batteries.
-* Insert electronics carrier board while connecting sensor cable, battery cable, and optionally float switch.
+* Insert battery packs into long end of housing.
+* Attach rubber Quik Cap to end of housing with batteries.
+* Insert electronics carrier board while connecting sensor cable and battery cable.
 * Insert desiccant and foam padding to eliminate internal movement.
-* Attach second rubber Quik Cap to open end of housing.
+* Attach second rubber Quik Cap to end of housing.
 
 
 
