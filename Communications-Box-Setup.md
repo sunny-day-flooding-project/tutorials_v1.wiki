@@ -27,5 +27,11 @@ After you write the image to the Raspberry Pi disk, you can set up the Bluetooth
 ## Updates not Reflected in the Image
 If updates are made to the Raspberry Pi OS and settings that are not reflected in the latest disk image, we will note them here.
 
+## Netgear AirCard 797S Mobile Hotspot
+If using the Netgear hotspot with you communications box, make sure the following three options are set as follows:
+* Time to sleep mode if no WiFi client connects: _Never_. We do not want the hotspot powering off.
+* WiFi signal range: _Extended_
+* WiFi band setting: _2.4 GHz only_. This signal is better at passing through obstructions. You could consider trying the 5 GHz signal instead if the hotspot is directly next to the gateway, but do not use the dual bands (both 2.4 & 5 GHz) setting.
+
 
 
