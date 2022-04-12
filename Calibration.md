@@ -1,5 +1,6 @@
+# This wiki outlines how to calibrate the Sunny Day Flooding Sensor. Read the entire document before completing.
 # Setting up for Calibration
-## Setting up the OLA
+## Configure the OLA
 * First connect to the OLA with a USB-C cable and access the menu using a terminal (e.g., SecureCRT or similar)
     * Make sure that the jumper is installed on the power connection to the OLA and that you do not connect your computer to the OLA while it is also connected to the battery pack
     * Follow ALL instructions for Sensor Setup Wiki! The only setting that will be different for calibration is the logging interval. To change this, go to menu 1 then sub menu number 3 to configure the pressure sensor to log at 1 Hz.
