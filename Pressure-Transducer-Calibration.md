@@ -40,18 +40,29 @@ When powering the OLA off of batteries, **MAKE SURE THE BATTERIES ARE INSTALLED 
     * Record the **max calibration depth** (cm)
 
 # Analyzing the Data
-1. Create new folder for sensor
-* Make a copy of the calibration spreadsheet and put it in this folder.
-* Download and save raw data output from logger 
-* Update master logger spreadsheet
-2. Import logger data into the “Raw Data” tab of the calibration spreadsheet. There should be 10 columns:
+*  After conducting the calibration experiment, disconnect the OLA from the battery pack.
+*  Remove the micro SD card on the back side of the OLA board. Using a microSD to SD card converter to plug the microSD into your computer. 
+*  Locate the files on the microSD card. They should include:
+   * dataLog0000.txt files
+   * serialLog0000.txt files
+   * OLA_settings.txt and OLA_deviceSettings.txt files (e.g., the ones you input from the terminal when configuring the OLA). Do not delete these. You can save a copy of them in the calibration folder if you would like a record of the settings used during calibration.
+* Look through the dataLog txt files on the microSD card to select the one that has all of the calibration data. Every time the OLA is rebooted, it creates a new dataLog file so depending on how many times you did this you will have lots of files. It is likely that one of the last dataLog files is the one you are looking for.
+* Create a new folder for the calibration data for this pressure transducer
+   * Copy over the template calibration spreadsheet
+   * Copy the dataLog file from the microSD Card here
+
+## dataLog file from the OLA
+If you configured the OLA correctly, the variables that should be reported in this log file should include:
 * rtcDate – date measurement was taken if properly setup (MM/DD/YY)
 * rtcTime – time measurement was taken (HH:MM:SS)
 * VIN - volts
 * aX, aY, aZ
-* imu_degC – OLA temperature
-* mbar – pressure 
-* degC – temperature in degree Celsius
-* depth_m – depth of measurement in meters
-* alt_m
+* imu_degC – temperature of the OLA
+* mbar – measured pressure 
+* degC – measured temperature in degree Celsius
 * count – observation number
+
+![Screen Shot 2022-04-12 at 10 00 35 AM](https://user-images.githubusercontent.com/40368514/162979726-1d69c7bd-4913-481b-b213-8f421fbe210e.png)
+
+If the data you collected does not match this, it is probably fine as long as the pressure and temperature readings make sense. You do not need to redo the calibration experiment, but you might have to work more to make sure the correct data is being selected in the template calibration spreadsheet which is expecting the inputs in the order of those shown above. 
+
