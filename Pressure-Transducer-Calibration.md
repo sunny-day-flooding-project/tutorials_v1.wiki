@@ -75,7 +75,12 @@ Import the data from the dataLog.txt file pulled from the OLA microSD card into 
 
 ## TempCorrection
 1. Input date, team member initials, pressure transducer ID, calibration indoor/outdoor
-2. Input atmospheric pressure and calibration depth
+2. Input atmospheric pressure and calibration depth. The spreadsheet will calculate:
+
+   _**Water Pressure (mbar) at Max Calibration Depth** = Calibration Depth (cm) * 0.981 mbar/cm_
+
+   _**Total Pressure (mbar) at Max Calibration Depth** = Water Pressure (mbar) at Max Calibration Depth + Atmospheric Pressure (mbar)_
+
 3. Re-select/drag/link or copy the (1) raw pressure and (2) raw temperature data from the 'Raw Data sheet' into the BLUE columns on the right. Likely issues: the data counts are different (longer/shorter) than the template, the columns of the raw data don't match what is currently linked. Doing this should regenerate the data shown on the plots.
 
 ![Screen Shot 2022-04-12 at 10 59 23 AM](https://user-images.githubusercontent.com/40368514/162992304-a19e8338-6981-428f-bd0e-8405cdddbb50.png)
@@ -85,12 +90,18 @@ Import the data from the dataLog.txt file pulled from the OLA microSD card into 
 ![Screen Shot 2022-04-12 at 10 39 26 AM](https://user-images.githubusercontent.com/40368514/162990072-cf7bbd7c-4baf-4a53-a5c3-2608d772492c.png)
 ![Screen Shot 2022-04-12 at 10 39 52 AM](https://user-images.githubusercontent.com/40368514/162990088-5331ff13-4e2c-445e-b2c3-7b0cfcce103b.png)
 
-5. Adjust the x and y axis of the Pressure Transducer Temperature Correction plot so that is reading in the rows of data determined in the step before (e.g., 241 to 409).
+5. Adjust the x and y axis of the Pressure Transducer Temperature Correction plot so that is reading in the rows of data determined in the step before (e.g., 241 to 409). If the R2 is < 0.90, consider re-running the experiment to get a better fit.
 6. Get the equation constants from the linear regression equation on the plot. Input the slope and intercept. The sensor offset is calculated. The slope and sensor offset will be used as input into the Pi later.
-7. Using the equation, we calculate the temperature corrected pressure and depth. Make sure that the GRAY columns of the corrected Temperature and Water Depth (on the right side) are calculating across the correct cells (e.g., length of the data varies). This data is plotted on the Plots sheet. 
+
+   _**Raw Pressure (mbar) = Slope (mbar/deg C) * Raw Temperature (deg C) + Intercept (mbar)**_ 
+
+7. Using the equations below, the spreadsheet calculates the temperature corrected pressure and depth. Make sure that the GRAY columns of the corrected Temperature and Water Depth (on the right side) are calculating across the correct cells (e.g., length of the data varies). This data is plotted on the Plots sheet. 
+
+   _**Temperature Corrected Pressure (mbar)** = Raw Pressure – (Intercept – Total Pressure at Max Calibration Depth) – Slope* Raw Temperature_ 
+
+   _**Temperature Corrected Water Depth (cm)** = (Temperature Corrected Pressure -Atmospheric Pressure) / Density of Water_ 
 
 ## Plots
 Use these plots to make sure the calibration results make sense (e.g., are the measured water depths as expected). 
 
 ![Screen Shot 2022-04-12 at 11 01 45 AM](https://user-images.githubusercontent.com/40368514/162992795-a478cc60-f67c-4119-9fdf-dc708f105c1f.png)
-
