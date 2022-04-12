@@ -66,3 +66,31 @@ If you configured the OLA correctly, the variables that should be reported in th
 
 If the data you collected does not match this, it is probably fine as long as the pressure and temperature readings make sense. You do not need to redo the calibration experiment, but you might have to work more to make sure the correct data is being selected in the template calibration spreadsheet which is expecting the inputs in the order of those shown above. 
 
+## Calibration Spreadsheet
+There are 3 sheets: (1) Raw Data (2) TempCorrection and (3) Plots.
+## Raw Data
+Import the data from the dataLog.txt file pulled from the OLA microSD card into this sheet.
+
+![Screen Shot 2022-04-12 at 10 07 26 AM](https://user-images.githubusercontent.com/40368514/162980980-f7c25116-c181-4a48-8dc5-ac820536b0c2.png)
+
+## TempCorrection
+1. Input date, team member initials, pressure transducer ID, calibration indoor/outdoor
+2. Input atmospheric pressure and calibration depth
+3. Re-select/drag/link or copy the (1) raw pressure and (2) raw temperature data from the 'Raw Data sheet' into the BLUE columns on the right. Likely issues: the data counts are different (longer/shorter) than the template, the columns of the raw data don't match what is currently linked. Doing this should regenerate the data shown on the plots.
+
+![Screen Shot 2022-04-12 at 10 59 23 AM](https://user-images.githubusercontent.com/40368514/162992304-a19e8338-6981-428f-bd0e-8405cdddbb50.png)
+
+4. Look at the Raw Pressure Readings (mbar) plot and Raw Temperature Readings (deg C) plot to select the data from the first 5 minute measurement at the calibration depth in the room temperature water. This is the data that was recorded when the pressure transducer was warming from being in the ice water. This is the data we want to get a linear regression for. You can record the row start/end of the selected data so you don't forget. Examples of how to get that info from the plot shown below.
+
+![Screen Shot 2022-04-12 at 10 39 26 AM](https://user-images.githubusercontent.com/40368514/162990072-cf7bbd7c-4baf-4a53-a5c3-2608d772492c.png)
+![Screen Shot 2022-04-12 at 10 39 52 AM](https://user-images.githubusercontent.com/40368514/162990088-5331ff13-4e2c-445e-b2c3-7b0cfcce103b.png)
+
+5. Adjust the x and y axis of the Pressure Transducer Temperature Correction plot so that is reading in the rows of data determined in the step before (e.g., 241 to 409).
+6. Get the equation constants from the linear regression equation on the plot. Input the slope and intercept. The sensor offset is calculated. The slope and sensor offset will be used as input into the Pi later.
+7. Using the equation, we calculate the temperature corrected pressure and depth. Make sure that the GRAY columns of the corrected Temperature and Water Depth (on the right side) are calculating across the correct cells (e.g., length of the data varies). This data is plotted on the Plots sheet. 
+
+## Plots
+Use these plots to make sure the calibration results make sense (e.g., are the measured water depths as expected). 
+
+![Screen Shot 2022-04-12 at 11 01 45 AM](https://user-images.githubusercontent.com/40368514/162992795-a478cc60-f67c-4119-9fdf-dc708f105c1f.png)
+
