@@ -1,4 +1,4 @@
-# Conducting the Experiment
+# Setting up for Calibration
 ## Setting up the OLA
 * First connect to the OLA with a USB-C cable and access the menu using a terminal (e.g., SecureCRT or similar)
     * Make sure that the jumper is installed on the power connection to the OLA and that you do not connect your computer to the OLA while it is also connected to the battery pack
@@ -26,12 +26,16 @@ When powering the OLA off of batteries, **MAKE SURE THE BATTERIES ARE INSTALLED 
     * Decide on max calibration depth, this will depend on the depth of the tub/sink/bucket you are using.
     * Measure incremental distance from the bottom of the pressure transducer up the 1/2 PVC pipe (usually 10cm increments) AFTER it has been glued otherwise measurements will be off
 
-* Connect sensor back to OLA board and power on before experiment
+# Experiment Setup
 * Have a separate barrel/tube/flume that is filled with room temperature water at a depth greater than or equal to the max calibration depth
-* Fill a bucket/sink with ice water and place the sensor into ice water to cool for a minimum of 5 minutes so the temperature stabilizes
-* Quickly transfer the sensor to the room temperature water and hold it steady at the maximum calibration depth for 4-5 minutes
-* Incrementally reduce the water depth at which the pressure sensor is logging data (based on the increments marked on the pipe) and hold at each depth for 1 minute
-* If you are not immediately analyzing the data, make a note of the following which will be needed as input into the calibration spreadsheet:
+* Have a separate bucket of ice cold water
+
+# Conducting the Calibration
+* Connect the pressure transducer back to the QWICC board if it isn't already. Boot up the OLA by pressing the power button.
+* Hold the pressure transducer in the ice water for a minimum of 5 minutes so the temperature stabilizes. DO NOT set it on the bottom of the bucket as this will impact the pressure transducer readings.
+* Transfer the pressure transducer to the room temperature water and hold it steady at the maximum calibration depth for 4-5 minutes
+* Next, incrementally reduce the water depth based on the marking predetermined on the PVC pipe. Hold at each depth for 1 minute.
+* If you are not immediately analyzing the data, write down the following which will be needed as input into the calibration spreadsheet:
     * Go online and get the **atmospheric pressure** in the area you are completing calibration if a gauge is not in the room (mbar)
     * Record the **max calibration depth** (cm)
 
