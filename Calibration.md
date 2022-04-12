@@ -1,4 +1,4 @@
-# This wiki outlines how to calibrate the Sunny Day Flooding Sensor. Read the entire document before completing.
+**This wiki outlines how to calibrate the Sunny Day Flooding Sensor. Read the entire document before completing.**
 # Setting up for Calibration
 ## Configure the OLA
 * First connect to the OLA with a USB-C cable and access the menu using a terminal (e.g., SecureCRT or similar)
