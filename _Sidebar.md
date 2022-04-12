@@ -5,7 +5,7 @@
 ## Setup 💻
 3. [Sensor setup](../wiki/Sensor-Setup)
 4. [Communications box setup](../wiki/Communications-Box-Setup)
-5. [Pressure Transducer Calibration](../wiki/Calibration)
+5. [Calibration](../wiki/Calibration)
 6. [Cloud setup](../wiki/Cloud-Setup)
 
 ## Deployment 🌊
