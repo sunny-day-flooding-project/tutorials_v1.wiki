@@ -1,26 +1,31 @@
 # Conducting the Experiment
-* Connect to OLA with USB-C and Terminal
-    * Make sure jumper is installed (not connected to battery pack)
-    * Follow instructions for Sensor Setup Wiki including:
-        * Update firmware
-        * Menu 1 Number 3: configure the pressure sensor to log at 1 Hz (Everything else can be setup after calibration)
-        * Update baud rate to 9600
-            * Close and re-establish connection to terminal
-* Connect sensor to the QWICC board while connected to computer
-    * Manually Boot the OLA (button on the board)
-    * Reestablish connection to terminal
-    * Configure OLA setting to get data from sensor using Menu 6.1
-* Disconnect from the computer and now install battery source
+## Setting up the OLA
+* First connect to the OLA with a USB-C cable and access the menu using a terminal (e.g., SecureCRT or similar)
+    * Make sure that the jumper is installed on the power connection to the OLA and that you do not connect your computer to the OLA while it is also connected to the battery pack
+    * Follow ALL instructions for Sensor Setup Wiki! The only setting that will be different for calibration is the logging interval. To change this, go to menu 1 then sub menu number 3 to configure the pressure sensor to log at 1 Hz.
 
-When powering the OLA off of batteries, **MAKE SURE THE BATTERIES ARE INSTALLED IN THE PROPER DIRECTION.** Pull off the jumper if it is on there. The picture below show the proper battery orientation. When installing batteries in the pressure logger be sure that the **positive end of the battery pack lines up with the red wire that goes to voltage input on the boards**. Installing the battery pack backwards fries the OLA board such that we are left with a dead pressure logger.
+* The OLA should be connected to the QWICC board. If not, connect it. 
+* Connect the pressure transducer to the other end of the QWICC board while the OLA is still connected to the computer
+    * Manually boot the OLA (press button on the board)
+    * Reestablish connection to terminal on your computer
+    * Configure OLA settings to get data from sensor using Menu 6.1
+* Disconnect from the computer, remove jumper, DO NOT ATTACH TO BATTERY PACK WITHOUT READING THE ENTIRE SECTION BELOW 
+
+## Batter Pack and Power
+When powering the OLA off of batteries, **MAKE SURE THE BATTERIES ARE INSTALLED IN THE PROPER DIRECTION.** The picture below show the proper battery orientation. When installing batteries in the pressure logger be sure that the **positive end of the battery pack lines up with the red wire that goes to voltage input on the boards**. Installing the battery pack backwards fries the OLA board such that we are left with a dead pressure logger.
 
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/69706727/162588736-0e027d54-cc54-4548-bf65-91e10b182150.png">
 
-* Power the configured OLA off batteries, following the instructions above. If it works. Power off OLA, disconnect QWICC connection to thread sensor wiring through PVC pipe
-* Cut PVC pipe to expected storm drain depth. Make sure the PVC pipe is watertight, threaded, and non-threaded parts of the PVC are sealed with PVC cement otherwise water will leak into the casing 
-* Mark depth measurement locations on PVC:
-    * Decide on max calibration depth (e.g., < 80cm) and use sharpie to mark it on the ½ PVC pipe only AFTER it has been glued otherwise measurements will be off
-    * With a sharpie, mark 10 cm (or 20 cm) increments from the bottom of the ½ pipe up to the max calibration depth 
+* Power the configured OLA off of the battery pack. To see if it works, press the power button on the OLA. 
+* Anytime you need to disconnect any of the wires between the OLA, QWICC board, BLE, or pressure sensor -- make sure to power everything off and remove the battery pack connection. 
+
+## PVC Piping
+* If the pressure transducer isn't already installed in a 1/2 pipe, disconnect it from the QWICC board and thread pressure transducer wiring through PVC pipe
+* Cut PVC pipe to expected storm drain depth (longest depth is probably 80 cm). Make sure the PVC pipe is watertight, threaded, and non-threaded parts of the PVC are sealed with PVC cement otherwise water will leak into the casing 
+* Mark depth measurement locations on PVC for calibration:
+    * Decide on max calibration depth, this will depend on the depth of the tub/sink/bucket you are using.
+    * Measure incremental distance from the bottom of the pressure transducer up the 1/2 PVC pipe (usually 10cm increments) AFTER it has been glued otherwise measurements will be off
+
 * Connect sensor back to OLA board and power on before experiment
 * Have a separate barrel/tube/flume that is filled with room temperature water at a depth greater than or equal to the max calibration depth
 * Fill a bucket/sink with ice water and place the sensor into ice water to cool for a minimum of 5 minutes so the temperature stabilizes
