@@ -1,24 +1,23 @@
 **This wiki outlines how to calibrate the Sunny Day Flooding Sensor. Read the entire document before completing.**
 # Hardware Setup
-## Configure the OLA
-* First connect to the OLA with a USB-C cable and access the menu using a terminal (e.g., SecureCRT or similar)
-    * Make sure that the jumper is installed on the power connection to the OLA and that you do not connect your computer to the OLA while it is also connected to the battery pack
-    * Follow ALL instructions for Sensor Setup Wiki! The only setting that will be different for calibration is the logging interval. To change this, go to menu 1 then sub menu number 3 to configure the pressure sensor to log at 1 Hz.
-
-* The OLA should be connected to the QWICC board. If not, connect it. 
-* Connect the pressure transducer to the other end of the QWICC board while the OLA is still connected to the computer
-    * Manually boot the OLA (press button on the board)
-    * Reestablish connection to terminal on your computer
-    * Configure OLA settings to get data from sensor using Menu 6.1
-* Disconnect from the computer, remove jumper, DO NOT ATTACH TO BATTERY PACK WITHOUT READING THE ENTIRE SECTION BELOW 
-
-## Batter Pack and Power
+## Battery Pack and Power
 When powering the OLA off of batteries, **MAKE SURE THE BATTERIES ARE INSTALLED IN THE PROPER DIRECTION.** The picture below show the proper battery orientation. When installing batteries in the pressure logger be sure that the **positive end of the battery pack lines up with the red wire that goes to voltage input on the boards**. Installing the battery pack backwards fries the OLA board such that we are left with a dead pressure logger.
 
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/69706727/162588736-0e027d54-cc54-4548-bf65-91e10b182150.png">
 
 * Power the configured OLA off of the battery pack. To see if it works, press the power button on the OLA. 
 * Anytime you need to disconnect any of the wires between the OLA, QWICC board, BLE, or pressure sensor -- make sure to power everything off and remove the battery pack connection. 
+
+## Configure the OLA
+* Disconnect OLA from battery pack if it is connected. Install the jumper on the header of the OLA board so that you can power up the OLA from your computer. Do not connect your computer to the OLA while it is also connected to the battery pack. 
+* First connect to the OLA with a USB-C cable and access the menu using a terminal (e.g., SecureCRT or similar)
+* Follow ALL instructions for Sensor Setup Wiki! The only setting that will be different for calibration is the logging interval. To change this, go to menu 1 then sub menu number 3 to configure the pressure sensor to log at 1 Hz. You want to make sure the OLA is recording the correct variables (listed below in the Analyzing Data section) so that the data can be easily imported into the template calibration spreadsheet.
+* The OLA should be connected to the QWICC board. If not, connect it. 
+* Connect the pressure transducer to the other end of the QWICC board while the OLA is still connected to the computer
+    * Manually boot the OLA (press button on the board)
+    * Reestablish connection to terminal on your computer
+    * Configure OLA settings to get data from sensor using Menu 6.1
+* Disconnect from the computer, remove jumper, attach to battery pack. REREAD SECTION ABOVE TO AVOID FRYING THE OLA!
 
 ## PVC Piping
 * If the pressure transducer isn't already installed in a 1/2 pipe, disconnect it from the QWICC board and thread pressure transducer wiring through PVC pipe
