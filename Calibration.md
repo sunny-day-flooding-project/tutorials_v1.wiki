@@ -83,7 +83,7 @@ Import the data from the dataLog.txt file pulled from the OLA microSD card into 
 
 3. Re-select/drag/link or copy the (1) raw pressure and (2) raw temperature data from the 'Raw Data sheet' into the BLUE columns on the right. Likely issues: the data counts are different (longer/shorter) than the template, the columns of the raw data don't match what is currently linked. Doing this should regenerate the data shown on the plots.
 
-![Screen Shot 2022-04-12 at 10 59 23 AM](https://user-images.githubusercontent.com/40368514/162992304-a19e8338-6981-428f-bd0e-8405cdddbb50.png)
+![Screen Shot 2022-04-12 at 11 18 16 AM](https://user-images.githubusercontent.com/40368514/162996144-237a5c1f-71da-496a-87ff-fe3b5d962002.png)
 
 4. Look at the Raw Pressure Readings (mbar) plot and Raw Temperature Readings (deg C) plot to select the data from the first 5 minute measurement at the calibration depth in the room temperature water. This is the data that was recorded when the pressure transducer was warming from being in the ice water. This is the data we want to get a linear regression for. You can record the row start/end of the selected data so you don't forget. Examples of how to get that info from the plot shown below.
 
