@@ -1,6 +1,13 @@
-This tutorial walks through how to set up the cloud components for data transmission from field sensors and cameras to our cloud database. For directions on how to edit the cloud components themselves, please refer to the [wiki for the data API](https://github.com/SunnyD-Flood-Sensor-Network/SunnyD_plumberAPI/wiki) and the [wiki for the picture API](https://github.com/SunnyD-Flood-Sensor-Network/SunnyD_photoAPI/wiki). 
+This tutorial walks through how to set up data transmission from field sensors and cameras to our cloud database. 
+
+In general, most things can be set up using the [data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) and [photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs)
 
 # Adding a sensor site
+Sensor site info is stored in a database table called `sensor_surveys`. Make a new site by adding a survey with the `add_survey` function:
+1. Navigate to the [data API endpoint](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs#/default/add_survey_add_survey_post)
+2. Click the "Try it out" button on the right side of the screen.
+3. A window with a JSON array is now editable underneath the heading "Request Body". Edit this with the site info that you want to add.
+4. Press `Execute`
 
 # Editing a sensor site
 
