@@ -13,4 +13,8 @@ Sensor site info is stored in a database table called `sensor_surveys`. Make a n
 This is currently only able to be changed by directly editing the table. In the future, an API endpoint on the photo API with be created to edit camera locations.
 
 # Adding a camera site
-Camera info is stored in a database table called `camera_locations`. This is currently only able to be changed by directly editing the table. In the future, an API endpoint on the photo API with be created to add and edit camera locations.
+Camera info is stored in a database table called `camera_locations`. Make a new camera by adding camera info with the `add_camera` function:
+1. Navigate to the [photo API endpoint](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs#/default/add_camera_site_add_camera_post)
+2. Click the "**Try it out**" button on the right side of the screen.
+3. Fill in the required values. `Place` should be the full name of the city and state. For example, **"Carolina Beach, North Carolina"**. The camera ID, should be a two letter abbreviation of the place, an underscore, and a unique two digit number. For example, **"CB_01"**.
+4. Press `Execute`. You should see a "SUCCESS!" response
