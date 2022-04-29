@@ -27,7 +27,7 @@ Our group uses the following settings for OLAs deployed in the field. Below are 
 * _3) Set Terminal Baud Rate:_ 9600
 * _5) Set Log Rate in seconds between readings:_ We log data every 6 minutes in the field.
 * _15) Use Pin 11 to control fast/slow logging:_ If you use a float switch or something similar to increase logging frequency when the water level passes a certain threshold, set this option to Yes. Chose No for a consistent logging frequency.
-* _10) Change this so it controls how frequently data is saved to and output file (.txt)
+* _10) Open new log files after:_ Change this so it controls how frequently data is saved to and output file (.txt)
 * _18) Slow logging interval (seconds):_ If you are changing logging frequencies as described in 15, this setting controls that slow logging interval.
 * _21) Minimum awake time between sleeps:_ 15000 ms. The total of 15 seconds allows 5 extra seconds compared to setting 6.2.3 after the sample to both transmit the data via BLE and give an opportunity to interrupt the OLA before it goes back to sleep.
 
