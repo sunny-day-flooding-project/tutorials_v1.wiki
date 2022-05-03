@@ -4,9 +4,15 @@ In general, most things can be set up using the [data API](https://api-sunnydayf
 
 # Adding a sensor site
 Sensor site info is stored in a database table called `sensor_surveys`. Make a new site by adding a survey with the `add_survey` function:
-1. Navigate to the [data API endpoint](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs#/default/add_survey_add_survey_post)
+1. Navigate to the [data API `write_survey` endpoint](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs#/default/write_survey_write_survey_post)
 2. Click the "**Try it out**" button on the right side of the screen.
-3. A window with a JSON array is now editable underneath the heading "**Request Body**". Edit this with the site info that you want to add.
+3. A window with a JSON array is now editable underneath the heading "**Request Body**". Edit this with the site info that you want to add. **The date_surveyed should be in '%Y%m%d%H%M%S' UTC time.**
+4. Press `Execute`
+
+# Viewing sensor site info
+1. Navigate to the [data API `get_surveys` endpoint](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs#/default/get_surveys_get_surveys_get)
+2. Click the "**Try it out**" button on the right side of the screen.
+3. Fill the `sensor_ID` box with the name of a sensor site (e.g., "BF_01") or "all"
 4. Press `Execute`
 
 # Editing a sensor site
