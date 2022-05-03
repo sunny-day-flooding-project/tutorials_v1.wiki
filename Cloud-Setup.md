@@ -1,6 +1,6 @@
 This page walks through how to set up data transmission from field sensors and cameras to our cloud database. 
 
-In general, most things can be set up using the [data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) and [photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs)
+In general, most things can be set up using the [data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) and [photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs). 
 
 # Adding a sensor site
 Sensor site info is stored in a database table called `sensor_surveys`. Make a new site by adding a survey with the `add_survey` function:
@@ -10,7 +10,7 @@ Sensor site info is stored in a database table called `sensor_surveys`. Make a n
 4. Press `Execute`
 
 # Editing a sensor site
-This is currently only able to be changed by directly editing the table. In the future, an API endpoint on the photo API with be created to edit sensor locations.
+This is currently only able to be changed by directly editing the Postgres table. In the future, an API endpoint on the photo API with be created to edit sensor locations.
 
 # Adding a camera site
 Camera info is stored in a database table called `camera_locations`. Make a new camera by adding camera info with the `add_camera` function:
@@ -20,4 +20,4 @@ Camera info is stored in a database table called `camera_locations`. Make a new 
 4. Press `Execute`. You should see a "SUCCESS!" response
 
 # Editing a camera site
-This is currently only able to be changed by directly editing the table. In the future, an API endpoint on the photo API with be created to edit camera locations.
+This is currently only able to be changed by directly editing the postgres table. In the future, an API endpoint on the photo API with be created to edit camera locations.
