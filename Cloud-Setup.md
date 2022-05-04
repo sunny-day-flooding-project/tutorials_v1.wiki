@@ -1,6 +1,7 @@
 # Overview
 
 This page walks through how to set up cloud components for the Sunny Day Flooding Sensors (SuDS) framework. This tutorial will cover:
+* High-level overview of the tools
 * [Setting up OpenShift](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-openshift)
 * Building containers
 * Creating a Postgres database
@@ -17,7 +18,7 @@ The SuDS uses the [OpenShift platform](https://www.redhat.com/en/technologies/cl
 
 ## Structure
 
-Each docker container is its own Build Configuration within OpenShift, with each Build Configuration pulling code from a GitHub repo and building a container.
+Each docker container is its own Deployment within OpenShift (the little blue circle thingamabobs in the image below), with each Deployment pulling code from a GitHub repo and building a container.
 
 Here is an annotated screenshot of the setup:
 ![](https://github.com/sunny-day-flooding-project/tutorials/blob/main/images/openshift_schema-01.png)
@@ -26,9 +27,16 @@ Here is an annotated screenshot of the setup:
 
 ✏️ **NOTE**
 
-We use Red Hat's OpenShift platform because we are fortunate to have access through UNC ITS' [Carolina CloudApps](https://cloudapps.unc.edu) program. We have not tested a set up with any other container hosting platform.
+We use Red Hat's OpenShift platform because we are fortunate to have access through UNC ITS' [Carolina CloudApps](https://cloudapps.unc.edu) program. We have not tested a set up with any other container hosting platform. A similar structure could be created using other container hosting platforms or cloud database systems.
 
 ***
+
+## Creating Deployments
+
+To create a deployment:
+1. Click `+Add` in the left sidebar
+2. To create the Postgres database container, click the `Developer Catalog/Database` option and follow the instructions to build a Postgres database container (w/persistent storage) from an OpenShift-supplied template.
+3. To create any of the other containers, click the `Git Repository/Import from Git` option. Paste in the URL of the GitHub repo for the container you want to create (These are linked at the top of this page under [Setting up OpenShift](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-openshift))
 
 # Setting up sensors and cameras
 
