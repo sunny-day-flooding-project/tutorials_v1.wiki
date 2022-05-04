@@ -7,6 +7,10 @@ This page walks through how to set up cloud components for the Sunny Day Floodin
 * Creating a Postgres database
 * [Setting up sensors and cameras](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-sensors-and-cameras)
 
+# Overview of tools
+
+![](https://github.com/sunny-day-flooding-project/tutorials/blob/main/images/suds_cloud_tools-01.png)
+
 # Setting up OpenShift
 
 The SuDS uses the [OpenShift platform](https://www.redhat.com/en/technologies/cloud-computing/openshift) to host docker containers that contain the:
