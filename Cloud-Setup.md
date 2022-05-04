@@ -4,7 +4,7 @@ This page walks through how to set up cloud components for the Sunny Day Floodin
 * Setting up OpenShift
 * Building containers
 * Creating a Postgres database
-* Setting up sensors and cameras
+* [Setting up sensors and cameras](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-sensors-and-cameras)
 
 Sensor and camera sites can be set up using the [data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) and [photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs). 
 
