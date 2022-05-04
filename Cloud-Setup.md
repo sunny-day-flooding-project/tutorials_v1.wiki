@@ -19,11 +19,17 @@ Sensor site info is stored in a database table called `sensor_surveys`. Make a n
 This is currently only able to be changed by directly editing the Postgres table. In the future, an API endpoint on the photo API will be created to edit sensor locations.
 
 # Adding a camera site
-Camera info is stored in a database table called `camera_locations`. Make a new camera by adding camera info with the `add_camera` function:
-1. Navigate to the [photo API endpoint](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs#/default/add_camera_site_add_camera_post)
+Camera info is stored in a database table called `camera_locations`. Make a new camera by adding camera info with the `write_camera` function:
+1. Navigate to the [photo API `write_camera` endpoint](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs#/default/add_a_new_camera_site_write_camera_post)
 2. Click the "**Try it out**" button on the right side of the screen.
 3. Fill in the required values. `Place` should be the full name of the city and state. For example, **"Carolina Beach, North Carolina"**. The camera ID, should be the letters "CAM", underscore, a two letter abbreviation of the place, another underscore, and a unique two digit number. For example, **"CAM_CB_01"**.
 4. Press `Execute`. You should see a "SUCCESS!" response
+
+# Viewing camera site info
+1. Navigate to the [photo API `get_cameras` endpoint](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs#/default/get_cameras_get_cameras_get)
+2. Click the "**Try it out**" button on the right side of the screen.
+3. Fill the `camera_ID` box with the name of a camera site (e.g., "CAM_BF_01") or "all"
+4. Press `Execute`
 
 # Editing a camera site
 This is currently only able to be changed by directly editing the postgres table. In the future, an API endpoint on the photo API will be created to edit camera locations.
