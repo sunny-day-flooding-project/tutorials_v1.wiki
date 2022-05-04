@@ -1,14 +1,38 @@
 # Overview
 
 This page walks through how to set up cloud components for the Sunny Day Flooding Sensors (SuDS) framework. This tutorial will cover:
-* Setting up OpenShift
+* [Setting up OpenShift](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-openshift)
 * Building containers
 * Creating a Postgres database
 * [Setting up sensors and cameras](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-sensors-and-cameras)
 
-Sensor and camera sites can be set up using the [data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) and [photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs). 
+# Setting up OpenShift
+
+The SuDS uses the [OpenShift platform](https://www.redhat.com/en/technologies/cloud-computing/openshift) to host docker containers that contain the:
+* 🐘 Postgres database - stores all of our data
+* 🗂️ [Data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) - How we send data from sensors to database. Code is [here](https://github.com/sunny-day-flooding-project/sdfp-api) 
+* 📷 [Photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs) - How we send pictures from gateways to our Google Drive storage. Code is [here](https://github.com/sunny-day-flooding-project/sdfp-photo-api)
+* 📈 [Data Viewer](https://sunnydayflood.apps.cloudapps.unc.edu) - Visualizes real-time data from sensors and cameras. Code is [here](https://github.com/sunny-day-flooding-project/SunnyD-Flooding)
+* 🔄 Processing function - Recurring function that processes raw sensor data, removes drift, sends flood alerts, etc. Code is [here](https://github.com/sunny-day-flooding-project/SunnyD_monitor)
+
+## Structure
+
+Each docker container is its own Build Configuration within OpenShift, with each Build Configuration pulling code from a GitHub repo and building a container.
+
+Here is an annotated screenshot of the setup:
+![](https://github.com/sunny-day-flooding-project/tutorials/blob/main/images/openshift_schema-01.png)
+
+***
+
+✏️ **NOTE**
+
+We use Red Hat's OpenShift platform because we are fortunate to have access through UNC ITS' [Carolina CloudApps](https://cloudapps.unc.edu) program. We have not tested a set up with any other container hosting platform.
+
+***
 
 # Setting up sensors and cameras
+
+Sensor and camera sites can be set up using the [data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) and [photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs). 
 
 ## Adding a sensor site
 Sensor site info is stored in a database table called `sensor_surveys`. Make a new site by adding a survey with the `write_survey` function:
