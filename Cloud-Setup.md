@@ -9,7 +9,7 @@ This page walks through how to set up cloud components for the Sunny Day Floodin
 
 # Overview of tools
 
-![](https://github.com/sunny-day-flooding-project/tutorials/blob/main/images/suds_cloud_tools-01.png)
+![](https://github.com/sunny-day-flooding-project/tutorials/blob/main/images/suds_cloud_tools_overview-01.png)
 
 # Setting up OpenShift
 
