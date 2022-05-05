@@ -148,7 +148,7 @@ To build a new version of a container:
 3. Click on the Deployment that you want to update. A right sidebar will appear - click the `Resources` tab.
 4. There will be a subheading called `Builds`, and you can click on the `Start Build` button to build the latest code from GitHub.
 
-# 4. Formatting your Postgres database
+# 4. Connecting to and formatting your Postgres database
 
 Once you have created your Deployment of the Postgres database container, you can connect to it from your local machine using the OpenShift Command Line tools and pgAdmin.
 
@@ -162,13 +162,25 @@ The SuDS uses particular table names and schema in a Postgres database, and we p
 
 ✏️ **NOTE**
 
-We recommend using the [VS Code IDE](https://code.visualstudio.com) for the CLI.
+We use the [VS Code IDE](https://code.visualstudio.com) for the CLI.
 
 ***
 
 2. Once installed, follow the [directions to login](https://docs.openshift.com/container-platform/4.7/cli_reference/openshift_cli/getting-started-cli.html#cli-logging-in_cli-developer-commands)
 
-3. Navigate to your OpenShift Console, the Topology tab, then click on the `postgresql` deployment. A right sidebar will appear - look for the name of your postgresql pod
+3. Navigate to your OpenShift Console, the Topology tab, then click on the `postgresql` deployment. A right sidebar will appear - click on the `Resources` tab and note the name of the `Pod`. If your Postgres Deployment is called "postgresql", the pod name will likely be `postgresql-1-[some string of numbers and letters]`. Note the name of this pod.
+
+4. Port forward your local Postgres port that pgAdmin will use to connect to the Postgres pod's `5432` port. You can use the following code in the OpenShift CLI.
+
+```
+oc port-forward [insert pod name here] [local port]:5432
+```
+
+5. Connect to the remote database using pgAdmin (or another database management software) using your local port that is forwarding to the remote port.
+
+6. "Restore" your database using this `.txt` file (link coming soon. May become a `.sql` file). The `.txt` file is the output of `pg_dump` using the `schema_only` option. 
+
+7. Once you have the database structured, you can move on to adding data & sensor/camera sites
 
 # 5. Setting up sensors and cameras
 
