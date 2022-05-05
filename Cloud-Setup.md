@@ -3,8 +3,8 @@
 This page walks through how to set up cloud components for the Sunny Day Flooding Sensors (SuDS) framework. This tutorial will cover:
 1. [High-level overview of the tools](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#1-overview-of-tools)
 2. [Setting up OpenShift](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#2-setting-up-openshift)
-3. Building containers
-4. Creating a Postgres database
+3. [Building containers](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#3-building-containers)
+4. [Creating a Postgres database](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#4-creating-a-postgres-database)
 5. [Setting up sensors and cameras](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#5-setting-up-sensors-and-cameras)
 
 # 1. Overview of tools
