@@ -1,24 +1,36 @@
 # Overview
 
 This page walks through how to set up cloud components for the Sunny Day Flooding Sensors (SuDS) framework. This tutorial will cover:
-* High-level overview of the tools
-* [Setting up OpenShift](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-openshift)
-* Building containers
-* Creating a Postgres database
-* [Setting up sensors and cameras](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-sensors-and-cameras)
+1. [High-level overview of the tools](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#overview-of-tools)
+2. [Setting up OpenShift](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-openshift)
+3. Building containers
+4. Creating a Postgres database
+5. [Setting up sensors and cameras](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-sensors-and-cameras)
 
-# Overview of tools
+# 1. Overview of tools
+
+## Main tools
+The SuDS framework relies on a few tools that require users to sign up and create accounts:
 
 ![](https://github.com/sunny-day-flooding-project/tutorials/blob/main/images/suds_cloud_tools_overview-01.png)
 
-# Setting up OpenShift
+## Other tools
+
+Most code required for SuDS is written in R or Python, so be sure to have those languages and any IDEs (integrated development environments) installed on your local machine for testing/debugging. For R, we recommend [RStudio](https://www.rstudio.com/products/rstudio/), and for Python, we like [PyCharm](https://www.jetbrains.com/pycharm/)
+
+To connect to the Postgres database that will be created in OpenShift, it is helpful to have [pgAdmin](https://www.pgadmin.org) or some other database management software installed on your local machine. Openshift [Command Line tools](https://docs.openshift.com/container-platform/4.7/cli_reference/openshift_cli/getting-started-cli.html) are needed to set up port forwarding and access the database.
+
+The repos that are built into Docker containers include a Dockerfile that describes the build characteristics. Understanding how [Docker](https://www.docker.com) works is helpful, but you do not need to have it installed locally unless you want to test builds locally.
+
+# 2. Setting up OpenShift
 
 The SuDS uses the [OpenShift platform](https://www.redhat.com/en/technologies/cloud-computing/openshift) to host docker containers that contain the:
 * 🐘 Postgres database - stores all of our data
+* 🔄 Processing function - Recurring function that processes raw sensor data, removes drift, sends flood alerts, etc. Code is [here](https://github.com/sunny-day-flooding-project/SunnyD_monitor)
 * 🗂️ [Data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) - How we send data from sensors to database. Code is [here](https://github.com/sunny-day-flooding-project/sdfp-api) 
 * 📷 [Photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs) - How we send pictures from gateways to our Google Drive storage. Code is [here](https://github.com/sunny-day-flooding-project/sdfp-photo-api)
 * 📈 [Data Viewer](https://sunnydayflood.apps.cloudapps.unc.edu) - Visualizes real-time data from sensors and cameras. Code is [here](https://github.com/sunny-day-flooding-project/SunnyD-Flooding)
-* 🔄 Processing function - Recurring function that processes raw sensor data, removes drift, sends flood alerts, etc. Code is [here](https://github.com/sunny-day-flooding-project/SunnyD_monitor)
+
 
 ## Structure
 
@@ -42,7 +54,11 @@ To create a deployment:
 2. To create the Postgres database container, click the `Developer Catalog/Database` option and follow the instructions to build a Postgres database container (w/persistent storage) from an OpenShift-supplied template.
 3. To create any of the other containers, click the `Git Repository/Import from Git` option. Paste in the URL of the GitHub repo for the container you want to create (These are linked at the top of this page under [Setting up OpenShift](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-openshift))
 
-# Setting up sensors and cameras
+# 3. Building containers
+
+# 4. Creating a Postgres database
+
+# 5. Setting up sensors and cameras
 
 Sensor and camera sites can be set up using the [data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) and [photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs). 
 
