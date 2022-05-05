@@ -54,6 +54,54 @@ To create a deployment:
 2. To create the Postgres database container, click the `Developer Catalog/Database` option and follow the instructions to build a Postgres database container (w/persistent storage) from an OpenShift-supplied template.
 3. To create any of the other containers, click the `Git Repository/Import from Git` option. Paste in the URL of the GitHub repo for the container you want to create (These are linked at the top of this page under [Setting up OpenShift](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#setting-up-openshift))
 
+## Environment variables
+
+Each container has a few environment variables that are supplied through OpenShift. This strategy keeps the environment variables secret, so instead of including sensitive password info in your code, your code references an environment variable that is then supplied by OpenShift.
+
+### All environment variables
+
+This is a list of all environment variables needed:
+
+| Variable | Description |
+| -------- | ----------- |
+| `GOOGLE_JSON_KEY` | A string denoting the content of a JSON key file that allows access to your Google Account |
+| `GOOGLE_SHARED_DRIVE_ID`| The ID of the **shared drive** where images are stored. The ID can be found at the end of the URL of the drive you wish to save images to |
+| `GOOGLE_SHEET_ID` | The ID of the Google Sheet where flood measurements are automatically written |
+| `GOOGLE_DRIVE_FOLDER_ID` | The ID of the **folder** within the shared drive that you wish to save images to |
+| `POSTGRESQL_PORT` | Usually 5432. Port of your Postgres database |
+| `POSTGRESQL_USER` | Admin |
+| `POSTGRESQL_PASSWORD` | The password of your Postgres database |
+| `POSTGRESQL_HOSTNAME` | |
+| `POSTGRESQL_DATABASE` | |
+| `MAILCHIMP_KEY` | |
+| `MAILCHIMP_LIST_ID` | |
+| `MAILCHIMP_INTEREST_ID` | |
+| `FIMAN_URL` | |
+
+This is a list of all environment variables broken down for each container:
+
+### 🔄 Processing function 
+* `GOOGLE_JSON_KEY`
+* `GOOGLE_SHARED_DRIVE_ID`
+* `GOOGLE_SHEET_ID`
+* `GOOGLE_DRIVE_FOLDER_ID`
+* `POSTGRESQL_PORT`
+* `POSTGRESQL_USER`
+* `POSTGRESQL_PASSWORD`
+* `POSTGRESQL_HOSTNAME`
+* `POSTGRESQL_DATABASE`
+* `MAILCHIMP_KEY`
+* `MAILCHIMP_LIST_ID`
+* `MAILCHIMP_INTEREST_ID`
+* `FIMAN_URL`
+
+### 🗂️ [Data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) 
+
+### 📷 [Photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs) 
+
+### 📈 [Data Viewer](https://sunnydayflood.apps.cloudapps.unc.edu) 
+
+
 # 3. Building containers
 
 # 4. Creating a Postgres database
