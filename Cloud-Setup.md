@@ -4,7 +4,7 @@ This page walks through how to set up cloud components for the Sunny Day Floodin
 1. [High-level overview of the tools](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#1-overview-of-tools)
 2. [Setting up OpenShift](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#2-setting-up-openshift)
 3. [Building containers](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#3-building-containers)
-4. [Formatting your Postgres database](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#4-creating-a-postgres-database)
+4. [Connecting to and formatting your Postgres database](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#4-connecting-to-and-formatting-your-postgres-database)
 5. [Setting up sensors and cameras](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#5-setting-up-sensors-and-cameras)
 
 # 1. Overview of tools
