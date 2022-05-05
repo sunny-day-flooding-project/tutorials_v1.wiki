@@ -131,6 +131,13 @@ This is a list of all environment variables broken down for each container:
 * `ADMIN_PSWD`
 * `FIMAN_URL`
 
+## PersistentVolumeClaims
+
+There are **2** PersistentVolumeClaims, which are persistent storage locations that are mounted to a deployment. 
+
+1. `postgresql` - This volume is automatically generated when following the OpenShift template for creating a persistent storage Postgres database. Ours is 2 GiB capacity.
+2. `photo-storage` - This volume must be manually created and mounted to the Photo API deployment at the path `/photo_storage`. To do this, click on the upper left `Developer` dropdown tab and select `Administrator`. Expand the `Storage` dropdown on the left sidebar and select `PersistentVolumeClaims`. Click the blue button at the top right of the screen called `Create PersistentVolumeClaim` and follow prompts to name it, select `Shared access (RWX)`, set the size to 2 GiB, and click `Create`. After creation, this volume can be mounted to a deployment by editing the volume. 
+
 # 3. Building containers
 
 # 4. Creating a Postgres database
