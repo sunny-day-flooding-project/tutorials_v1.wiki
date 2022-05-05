@@ -7,14 +7,14 @@ For more information about SuDS, check out this repo's [README](https://github.c
 The tutorials below are organized by type and in the recommended order of completion. 
 
 ## Construction 🔧
-1. [Sensor construction](../wiki/Sensor-Construction)
-2. [Communications box construction](../wiki/Communications-Box-Construction)
+1. [Sensor construction](../wiki/1-Sensor-Construction)
+2. [Communications box construction](../wiki/2-Communications-Box-Construction)
 
 ## Setup 💻
-3. [Sensor setup](../wiki/Sensor-Setup)
-4. [Communications box setup](../wiki/Communications-Box-Setup)
-5. [Calibration](../wiki/Calibration)
-6. [Cloud setup](../wiki/Cloud-Setup)
+3. [Sensor setup](../wiki/3-Sensor-Setup)
+4. [Communications box setup](../wiki/4-Communications-Box-Setup)
+5. [Calibration](../wiki/5-Calibration)
+6. [Cloud setup](../wiki/6-Cloud-Setup)
 
 ## Deployment 🌊
-7. [Deployment](../wiki/Deployment)
+7. [Deployment](../wiki/7-Deployment)
