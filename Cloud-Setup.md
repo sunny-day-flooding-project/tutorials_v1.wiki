@@ -4,7 +4,7 @@ This page walks through how to set up cloud components for the Sunny Day Floodin
 1. [High-level overview of the tools](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#1-overview-of-tools)
 2. [Setting up OpenShift](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#2-setting-up-openshift)
 3. [Building containers](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#3-building-containers)
-4. [Creating a Postgres database](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#4-creating-a-postgres-database)
+4. [Formatting your Postgres database](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#4-creating-a-postgres-database)
 5. [Setting up sensors and cameras](https://github.com/sunny-day-flooding-project/tutorials/wiki/Cloud-Setup#5-setting-up-sensors-and-cameras)
 
 # 1. Overview of tools
@@ -140,7 +140,35 @@ There are **2** PersistentVolumeClaims, which are persistent storage locations t
 
 # 3. Building containers
 
-# 4. Creating a Postgres database
+After creating your OpenShift Deployments and Postgres database deployment configuration, you can work locally to update any code served in the containers.
+
+To build a new version of a container:
+1. Push your code changes to your GitHub repo that is linked to your Deployment
+2. Navigate to you OpenShift Console, click on the `Topology` tab on the left while in `Developer` view.
+3. Click on the Deployment that you want to update. A right sidebar will appear - click the `Resources` tab.
+4. There will be a subheading called `Builds`, and you can click on the `Start Build` button to build the latest code from GitHub.
+
+# 4. Formatting your Postgres database
+
+Once you have created your Deployment of the Postgres database container, you can connect to it from your local machine using the OpenShift Command Line tools and pgAdmin.
+
+The SuDS uses particular table names and schema in a Postgres database, and we provide a `.txt` file that can be used to recreate the structure of our database. 
+
+## OpenShift Command Line Interface (CLI)
+
+1. Install the CLI following instructions [here](https://docs.openshift.com/container-platform/4.7/cli_reference/openshift_cli/getting-started-cli.html#installing-openshift-cli)
+
+***
+
+✏️ **NOTE**
+
+We recommend using the [VS Code IDE](https://code.visualstudio.com) for the CLI.
+
+***
+
+2. Once installed, follow the [directions to login](https://docs.openshift.com/container-platform/4.7/cli_reference/openshift_cli/getting-started-cli.html#cli-logging-in_cli-developer-commands)
+
+3. Navigate to your OpenShift Console, the Topology tab, then click on the `postgresql` deployment. A right sidebar will appear - look for the name of your postgresql pod
 
 # 5. Setting up sensors and cameras
 
