@@ -34,7 +34,7 @@ The SuDS uses the [OpenShift platform](https://www.redhat.com/en/technologies/cl
 
 ## Structure
 
-Each docker container is its own Deployment within OpenShift (the little blue circle thingamabobs in the image below), with each Deployment pulling code from a GitHub repo and building a container.
+Each docker container is its own "Deployment" within OpenShift (the little blue circle thingamabobs in the image below), with each Deployment pulling code from a GitHub repo and building a container. Together, the containers make up a [Kubernetes](https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/) cluster.
 
 Here is an annotated screenshot of the setup:
 ![](https://github.com/sunny-day-flooding-project/tutorials/blob/main/images/openshift_schema-01.png)
