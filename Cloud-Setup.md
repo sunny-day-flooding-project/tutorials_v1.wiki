@@ -71,16 +71,20 @@ This is a list of all environment variables needed:
 | `POSTGRESQL_PORT` | Usually `5432`. Port of your Postgres database |
 | `POSTGRESQL_USER` | `Admin` |
 | `POSTGRESQL_PASSWORD` | The password of your Postgres database |
-| `POSTGRESQL_HOSTNAME` | Ours is structured `[postgres deployment name].[project name].svc.cluster.local`, replacing the deployment and project names with your own |
+| `POSTGRESQL_HOSTNAME` or `POSTGRESQL_HOST` | Ours is structured `[postgres deployment name].[project name].svc.cluster.local`, replacing the deployment and project names with your own |
 | `POSTGRESQL_DATABASE` | The name of your database |
 | `MAILCHIMP_KEY` | The Mailchimp API Key |
 | `MAILCHIMP_LIST_ID` | The ID of your audience list |
 | `MAILCHIMP_INTEREST_ID` | The ID of your audience interest category, which in this case is the location names which people have signed up to receive alerts from |
+| `ADMIN_PSWD` | Password to sign in as Admin on Data Viewer to access additional sensor info |
 | `FIMAN_URL` | API URL to collect data from [NC FIMAN](https://fiman.nc.gov) gauges |
+| `username` | Username to authenticate API usage |
+| `password` | Password to authenticate API usage |
 
 This is a list of all environment variables broken down for each container:
 
 ### 🔄 Processing function 
+
 * `GOOGLE_JSON_KEY`
 * `GOOGLE_SHARED_DRIVE_ID`
 * `GOOGLE_SHEET_ID`
@@ -97,10 +101,35 @@ This is a list of all environment variables broken down for each container:
 
 ### 🗂️ [Data API](https://api-sunnydayflood.apps.cloudapps.unc.edu/docs) 
 
+* `POSTGRESQL_PORT`
+* `POSTGRESQL_USER`
+* `POSTGRESQL_PASSWORD`
+* `POSTGRESQL_HOSTNAME`
+* `POSTGRESQL_DATABASE`
+* `username`
+* `password`
+
 ### 📷 [Photo API](https://photos-sunnydayflood.apps.cloudapps.unc.edu/docs) 
+
+* `POSTGRESQL_PORT`
+* `POSTGRESQL_USER`
+* `POSTGRESQL_PASSWORD`
+* `POSTGRESQL_HOSTNAME`
+* `POSTGRESQL_DATABASE`
+* `GOOGLE_JSON_KEY`
+* `GOOGLE_DRIVE_FOLDER_ID`
+* `username`
+* `password`
 
 ### 📈 [Data Viewer](https://sunnydayflood.apps.cloudapps.unc.edu) 
 
+* `POSTGRESQL_PORT`
+* `POSTGRESQL_USER`
+* `POSTGRESQL_PASSWORD`
+* `POSTGRESQL_HOST` - Note this one ends with "HOST". This should be changed to match others in the future
+* `POSTGRESQL_DATABASE`
+* `ADMIN_PSWD`
+* `FIMAN_URL`
 
 # 3. Building containers
 
