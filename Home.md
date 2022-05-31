@@ -7,7 +7,7 @@ For more information about SuDS, check out this repo's [README](https://github.c
 The tutorials below are organized by type and in the recommended order of completion. These pages are also available on the right side of the screen under the `Pages` sidebar
 
 ## Construction 🔧
-1. [Sensor construction](../wiki/1.-Sensor-Construction)
+1. [Sensor construction](../wiki/1.-Pressure-Logger-Construction)
 2. [Communications box construction](../wiki/2.-Communications-Box-Construction)
 
 ## Setup 💻
