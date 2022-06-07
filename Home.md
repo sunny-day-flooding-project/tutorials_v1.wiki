@@ -12,8 +12,8 @@ The tutorials below are organized by type and in the recommended order of comple
 
 ## Setup 💻
 3. [Pressure Logger setup](../wiki/3.-Pressure-Logger-Setup)
-4. [Communications Gateway setup](../wiki/4.-Communications-Gateway-Setup)
-5. [Calibration](../wiki/5.-Calibration)
+4. [Calibration](../wiki/4.-Calibration)
+5. [Communications Gateway setup](../wiki/5.-Communications-Gateway-Setup)
 6. [Cloud setup](../wiki/6.-Cloud-Setup)
 
 ## Deployment 🌊
