@@ -10,13 +10,11 @@ The tutorials below are organized by type and in the recommended order of comple
 1. [Pressure Logger Construction](../wiki/1.-Pressure-Logger-Construction)
 2. [Pressure Logger Setup](../wiki/2.-Pressure-Logger-Setup)
 3. [Pressure Logger Calibration](../wiki/3.-Pressure-Logger-Calibration)
-2. [Communications Gateway construction](../wiki/2.-Communications-Gateway-Construction)
 
-## Setup 💻
-3. [Pressure Logger setup](../wiki/3.-Pressure-Logger-Setup)
-4. [Calibration](../wiki/4.-Calibration)
-5. [Communications Gateway setup](../wiki/5.-Communications-Gateway-Setup)
-6. [Cloud setup](../wiki/6.-Cloud-Setup)
+## Communications Gateway 💻
+3. [Communications Gateway Construction](../wiki/4.-Communications-Gateway-Construction)
+4. [Communications Gateway Setup] Calibration](../wiki/5.-Communications-Gateway-Calibration)
+5. [Cloud Setup](../wiki/6.-Cloud-Setup)
 
 ## Deployment 🌊
-7. [Deployment](../wiki/7.-Deployment)
+7. [SuDS Deployment](../wiki/7.-SuDS-Deployment)
