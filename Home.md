@@ -13,7 +13,7 @@ The tutorials below are organized by type and in the recommended order of comple
 
 ## Communications Gateway 💻
 3. [Communications Gateway Construction](../wiki/4.-Communications-Gateway-Construction)
-4. [Communications Gateway Setup] Calibration](../wiki/5.-Communications-Gateway-Setup)
+4. [Communications Gateway Setup](../wiki/5.-Communications-Gateway-Setup)
 5. [Cloud Setup](../wiki/6.-Cloud-Setup)
 
 ## Deployment 🌊
