@@ -8,7 +8,7 @@ The tutorials below are organized by type and in the recommended order of comple
 
 ## Pressure Logger 🔧
 1. [Pressure Logger Construction](../wiki/1.-Pressure-Logger-Construction)
-2. [Pressure Logger Setup](../wiki/2.-Pressure-Logger-Precautions)
+2. [Pressure Logger Precautions](../wiki/2.-Pressure-Logger-Precautions)
 3. [Pressure Logger Setup](../wiki/3.-Pressure-Logger-Setup)
 4. [Pressure Logger Calibration](../wiki/4.-Pressure-Logger-Calibration)
 
