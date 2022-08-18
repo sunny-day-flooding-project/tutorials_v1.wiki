@@ -19,3 +19,5 @@ The tutorials below are organized by type and in the recommended order of comple
 
 ## Deployment 🌊
 7. [SuDS Deployment](../wiki/8.-SuDS-Deployment)
+
+Acknowledgements: These wikis were developed by Jasmine Hayden-Lowe as part of her summer undergraduate research at NCSU while working with the Sunny Day Flooding Project Team. 
